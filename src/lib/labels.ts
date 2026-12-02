@@ -25,6 +25,11 @@ export const performanceNames: Record<string, string> = {
   short: 'Corta', strong: 'Intensa', soft: 'Suave',
 }
 
-/** Traduce un acorde o rendimiento; si no hay traducción, devuelve el original. */
+export const popularityNames: Record<string, string> = {
+  'very high': 'Muy alta', high: 'Alta', medium: 'Media', low: 'Baja', 'very low': 'Muy baja', 'not popular': 'Poco conocida',
+}
+
+/** Traduce un acorde, rendimiento o popularidad; si no hay traducción, devuelve el original. */
 export const translateAccord = (accord: string) => accordNames[accord.toLowerCase()] || accord
 export const translatePerformance = (value: string) => performanceNames[value.toLowerCase()] || value
+export const translatePopularity = (value: string) => popularityNames[value.toLowerCase()] || value

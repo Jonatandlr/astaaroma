@@ -46,7 +46,7 @@ export default function HomePage() {
 
       <SiteFooter />
       <FloatingWhatsApp />
-      <ProductDetails product={activeProduct} onClose={() => setActiveProduct(null)} />
+      {activeProduct && <ProductDetails key={activeProduct.id} product={activeProduct} onClose={() => setActiveProduct(null)} />}
     </main>
   )
 }

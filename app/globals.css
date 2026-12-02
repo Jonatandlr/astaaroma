@@ -252,3 +252,13 @@ html[data-reveal-ready='true'] [data-reveal]:not([data-reveal-visible='true']) {
 @media (prefers-reduced-motion: reduce) {
   html[data-reveal-ready='true'] [data-reveal]:not([data-reveal-visible='true']) { opacity: 1 !important; transform: none !important; will-change: auto !important; }
 }
+
+/* Presentaciones (tamaños) */
+.price-from { color: #88867c; font-size: 9px; }
+.size-options { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 2px; }
+.size-options button { padding: 7px 11px; border: 1px solid #ded8cc; background: transparent; color: #41453d; font-size: 10px; cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
+.size-options button.is-active { background: var(--forest); border-color: var(--forest); color: #fff; }
+.size-options button.is-out { text-decoration: line-through; opacity: .6; }
+html[data-theme='dark'] .price-from { color: #a9a59b; }
+html[data-theme='dark'] .size-options button { color: #ddd7cc; border-color: #393d39; }
+html[data-theme='dark'] .size-options button.is-active { background: #81916a; border-color: #81916a; color: #121512; }

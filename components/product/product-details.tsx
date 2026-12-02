@@ -1,24 +1,36 @@
+'use client'
+
+import { useState } from 'react'
 import { MessageCircle, X } from 'lucide-react'
-import type { Product } from '@/src/types/product'
-import { translateAccord, translatePerformance } from '@/src/lib/labels'
-import { productFullName, productMeta, store } from '@/src/lib/products'
+import type { Product, ProductVariant } from '@/src/types/product'
+import { sortedVariants, variantStatus } from '@/src/lib/catalog'
+import { translateAccord, translatePerformance, translatePopularity } from '@/src/lib/labels'
+import { productFullName, store } from '@/src/lib/products'
 import { AvailabilityBadge } from '@/components/shared/availability-badge'
 import { Bottle } from '@/components/shared/bottle'
-import { Price } from '@/components/shared/price'
+import { VariantPrice } from '@/components/shared/price'
 import { WhatsAppLink } from '@/components/shared/whatsapp-link'
 
 interface ProductDetailsProps {
-  product: Product | null
+  product: Product
   onClose: () => void
 }
 
 /**
  * Modal con la ficha completa del perfume.
- * Acordes, notas, duración, estela, año y perfumistas vienen de la API de Fragella
+ * Precio, stock y tamaño dependen de la presentación elegida.
+ * Acordes, notas, duración, estela, valoración, año y perfumistas vienen de Fragella
  * (guardados en products.json por `scripts/sync-perfume-images.mjs`).
+ *
+ * Montar con `key={product.id}` para que la presentación elegida se reinicie al cambiar de perfume.
  */
 export function ProductDetails({ product, onClose }: ProductDetailsProps) {
-  if (!product) return null
+  const variants = sortedVariants(product)
+  const [selectedIndex, setSelectedIndex] = useState(() =>
+    Math.max(0, variants.findIndex((variant) => variantStatus(variant) !== 'out_of_stock')))
+  const variant = variants[selectedIndex]
+  const status = variantStatus(variant)
+  const concentration = variants.length === 1 ? [product.concentration, `${variant.sizeMl} ml`] : [product.concentration]
 
   return (
     <div
@@ -31,24 +43,27 @@ export function ProductDetails({ product, onClose }: ProductDetailsProps) {
         <button className="modal-close" onClick={onClose} aria-label="Cerrar detalles"><X size={18} /></button>
 
         <div className="detail-image">
-          <Bottle name={productFullName(product)} image={product.image} large out={product.status === 'out_of_stock'} />
+          <Bottle name={productFullName(product)} image={product.image} large out={status === 'out_of_stock'} />
         </div>
 
         <div className="detail-copy">
           <span className="eyebrow">{product.brand} · {product.category === 'niche' ? 'Perfumería de nicho' : 'Diseñador'}</span>
           <h2 id="detail-title">{product.name}</h2>
-          {productMeta(product) && <p className="detail-meta">{productMeta(product)}</p>}
-          <div className="detail-price"><Price product={product} /></div>
-          <AvailabilityBadge status={product.status} />
+          {concentration.some(Boolean) && <p className="detail-meta">{concentration.filter(Boolean).join(' · ')}</p>}
+
+          {variants.length > 1 && <SizeSelector variants={variants} selectedIndex={selectedIndex} onSelect={setSelectedIndex} />}
+
+          <div className="detail-price"><VariantPrice variant={variant} /></div>
+          <AvailabilityBadge status={status} />
           {product.description && <p className="detail-description">{product.description}</p>}
 
           <Accords accords={product.accords} />
           <Notes notes={product.notes} />
-          <Performance longevity={product.longevity} sillage={product.sillage} />
+          <Performance product={product} />
           <Facts year={product.year} perfumers={product.perfumers} />
 
-          <WhatsAppLink product={product} className="button-primary detail-cta">
-            <MessageCircle size={17} />{ctaLabel(product.status)}
+          <WhatsAppLink product={product} variant={variant} className="button-primary detail-cta">
+            <MessageCircle size={17} />{ctaLabel(status)}
           </WhatsAppLink>
           {!store.whatsappNumber && <p className="setup-note">Contacto por WhatsApp próximamente.</p>}
         </div>
@@ -57,10 +72,35 @@ export function ProductDetails({ product, onClose }: ProductDetailsProps) {
   )
 }
 
-function ctaLabel(status: Product['status']) {
+function ctaLabel(status: ReturnType<typeof variantStatus>) {
   if (status === 'out_of_stock') return 'Consultar próxima disponibilidad'
   if (status === 'coming_soon') return 'Consultar disponibilidad'
   return 'Consultar por WhatsApp'
+}
+
+interface SizeSelectorProps {
+  variants: ProductVariant[]
+  selectedIndex: number
+  onSelect: (index: number) => void
+}
+
+function SizeSelector({ variants, selectedIndex, onSelect }: SizeSelectorProps) {
+  return (
+    <div className="size-options" role="radiogroup" aria-label="Presentación">
+      {variants.map((variant, index) => (
+        <button
+          key={variant.sizeMl}
+          type="button"
+          role="radio"
+          aria-checked={index === selectedIndex}
+          className={`${index === selectedIndex ? 'is-active' : ''}${variantStatus(variant) === 'out_of_stock' ? ' is-out' : ''}`}
+          onClick={() => onSelect(index)}
+        >
+          {variant.sizeMl} ml
+        </button>
+      ))}
+    </div>
+  )
 }
 
 function Accords({ accords }: { accords?: string[] }) {
@@ -87,12 +127,18 @@ function Notes({ notes }: { notes: Product['notes'] }) {
   )
 }
 
-function Performance({ longevity, sillage }: { longevity?: string | null; sillage?: string | null }) {
-  if (!longevity && !sillage) return null
+/** Duración, estela, valoración y popularidad (solo las que existan). */
+function Performance({ product }: { product: Product }) {
+  const items = [
+    product.longevity && { label: 'Duración estimada', value: translatePerformance(product.longevity) },
+    product.sillage && { label: 'Estela estimada', value: translatePerformance(product.sillage) },
+    product.rating && { label: 'Valoración', value: `★ ${product.rating.toFixed(1)} / 5` },
+    product.popularity && { label: 'Popularidad', value: translatePopularity(product.popularity) },
+  ].filter((item): item is { label: string; value: string } => Boolean(item))
+  if (items.length === 0) return null
   return (
     <div className="performance-grid" aria-label="Rendimiento estimado">
-      {longevity && <div><span>Duración estimada</span><strong>{translatePerformance(longevity)}</strong></div>}
-      {sillage && <div><span>Estela estimada</span><strong>{translatePerformance(sillage)}</strong></div>}
+      {items.map(({ label, value }) => <div key={label}><span>{label}</span><strong>{value}</strong></div>)}
     </div>
   )
 }

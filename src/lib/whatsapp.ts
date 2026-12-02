@@ -1,12 +1,20 @@
-import type { Product, Store } from '@/src/types/product'
+import type { Product, ProductVariant, Store } from '@/src/types/product'
 import { currentPrice, formatPrice } from '@/src/lib/catalog'
 
-export function whatsappLink(store: Store, product?: Product) {
+/**
+ * Enlace wa.me con mensaje prellenado.
+ * Sin producto → mensaje general. Con presentación → menciona tamaño y precio.
+ */
+export function whatsappLink(store: Store, product?: Product, variant?: ProductVariant) {
   if (!store.whatsappNumber.trim()) return null
   const number = store.whatsappNumber.replace(/\D/g, '')
   if (!number) return null
-  const message = product
-    ? `Hola, ASTA AROMA. Me interesa el ${product.brand} ${product.name}${currentPrice(product) !== null ? ` (${formatPrice(currentPrice(product)!)})` : ''}. ¿Podrían compartirme más información sobre su disponibilidad?`
-    : 'Hola, ASTA AROMA. Me gustaría conocer más sobre su catálogo y disponibilidad.'
+
+  let message = 'Hola, ASTA AROMA. Me gustaría conocer más sobre su catálogo y disponibilidad.'
+  if (product) {
+    const size = variant ? ` ${variant.sizeMl} ml` : ''
+    const price = variant ? currentPrice(variant) : null
+    message = `Hola, ASTA AROMA. Me interesa el ${product.brand} ${product.name}${size}${price !== null ? ` (${formatPrice(price)})` : ''}. ¿Podrían compartirme más información sobre su disponibilidad?`
+  }
   return `https://wa.me/${number}?text=${encodeURIComponent(message)}`
 }

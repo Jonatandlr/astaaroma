@@ -1,23 +1,38 @@
 [
   {
-    "id": "valentino-born-in-roma-intense",
+    "id": "Valentino-Uomo-Born-In-Roma-Intense",
     "brand": "Valentino",
-    "name": "Born in Roma Intense",
+    "name": "Valentino Uomo Born In Roma Intense",
     "concentration": "Eau de Parfum",
-    "sizeMl": null,
     "gender": "men",
     "category": "designer",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "available",
     "visible": true,
     "featured": true,
-    "badges": ["destacado"],
-    "image": "/images/products/valentino-born-in-roma-intense.webp",
+    "badges": [
+      "destacado"
+    ],
     "description": "",
-    "notes": { "top": ["Vanilla"], "heart": ["Lavender"], "base": ["Vetiver"] },
-    "stockQuantity": 4,
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 100,
+        "stockQuantity": 4,
+        "price": 2499,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/Valentino-Uomo-Born-In-Roma-Intense.webp",
+    "notes": {
+      "top": [
+        "Vanilla"
+      ],
+      "heart": [
+        "Lavender"
+      ],
+      "base": [
+        "Vetiver"
+      ]
+    },
     "accords": [
       "vanilla",
       "lavender",
@@ -29,27 +44,38 @@
       "sweet"
     ],
     "year": 2023,
-    "perfumers": ["Antoine Maisondieu", "Guillaume Flavigny"],
+    "perfumers": [
+      "Antoine Maisondieu",
+      "Guillaume Flavigny"
+    ],
     "longevity": "Long Lasting",
-    "sillage": "Moderate"
+    "sillage": "Moderate",
+    "rating": 4.3,
+    "popularity": "Very high"
   },
   {
-    "id": "chanel-bleu-de-chanel-edp",
+    "id": "bleu-de-chanel-eau-de-parfum-chanel-for-men",
     "brand": "Chanel",
     "name": "Bleu de Chanel",
     "concentration": "Eau de Parfum",
-    "sizeMl": null,
     "gender": "men",
     "category": "designer",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "low_stock",
     "visible": true,
     "featured": true,
-    "badges": ["destacado"],
-    "image": "/images/products/chanel-bleu-de-chanel-edp.webp",
+    "badges": [
+      "destacado"
+    ],
     "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 100,
+        "stockQuantity": 2,
+        "price": 2599,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/bleu-de-chanel-eau-de-parfum-chanel-for-men.webp",
     "notes": {
       "top": [
         "Grapefruit",
@@ -60,7 +86,12 @@
         "Aldehydes",
         "Coriander"
       ],
-      "heart": ["Ginger", "Nutmeg", "Jasmine", "Melon"],
+      "heart": [
+        "Ginger",
+        "Nutmeg",
+        "Jasmine",
+        "Melon"
+      ],
       "base": [
         "Incense",
         "Amber",
@@ -71,7 +102,6 @@
         "Labdanum"
       ]
     },
-    "stockQuantity": 2,
     "accords": [
       "citrus",
       "amber",
@@ -85,33 +115,52 @@
       "powdery"
     ],
     "year": 2014,
-    "perfumers": ["Jacques Polge"],
+    "perfumers": [
+      "Jacques Polge"
+    ],
     "longevity": "Long Lasting",
-    "sillage": "Moderate"
+    "sillage": "Moderate",
+    "rating": 4.33,
+    "popularity": "Very high"
   },
   {
-    "id": "dior-sauvage-edp",
+    "id": "Christian-Dior-Dior-Sauvage-Edp",
     "brand": "Dior",
     "name": "Sauvage",
     "concentration": "Eau de Parfum",
-    "sizeMl": null,
     "gender": "men",
     "category": "designer",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "available",
     "visible": true,
     "featured": true,
-    "badges": ["destacado"],
-    "image": "/images/products/dior-sauvage-edp.webp",
+    "badges": [
+      "destacado"
+    ],
     "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 100,
+        "stockQuantity": 3,
+        "price": 2799,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/Christian-Dior-Dior-Sauvage-Edp.webp",
     "notes": {
-      "top": ["Bergamot"],
-      "heart": ["Sichuan Pepper", "Lavender", "Star Anise", "Nutmeg"],
-      "base": ["Ambroxan", "Vanilla"]
+      "top": [
+        "Bergamot"
+      ],
+      "heart": [
+        "Sichuan Pepper",
+        "Lavender",
+        "Star Anise",
+        "Nutmeg"
+      ],
+      "base": [
+        "Ambroxan",
+        "Vanilla"
+      ]
     },
-    "stockQuantity": 3,
     "accords": [
       "fresh spicy",
       "citrus",
@@ -125,33 +174,56 @@
       "floral"
     ],
     "year": 2018,
-    "perfumers": ["François Demachy"],
+    "perfumers": [
+      "François Demachy"
+    ],
     "longevity": "Long Lasting",
-    "sillage": "Strong"
+    "sillage": "Strong",
+    "rating": 4.23,
+    "popularity": "Very high"
   },
   {
-    "id": "jean-paul-gaultier-le-male",
+    "id": "Jean-Paul-Gaultier-Le-Male-Edt-1",
     "brand": "Jean Paul Gaultier",
     "name": "Le Male",
     "concentration": "Eau de Toilette",
-    "sizeMl": null,
     "gender": "men",
     "category": "designer",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "low_stock",
     "visible": true,
     "featured": false,
     "badges": [],
-    "image": "/images/products/jean-paul-gaultier-le-male.webp",
     "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 125,
+        "stockQuantity": 2,
+        "price": null,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/Jean-Paul-Gaultier-Le-Male-Edt-1.webp",
     "notes": {
-      "top": ["Lavender", "Mint", "Cardamom", "Bergamot", "Artemisia"],
-      "heart": ["Cinnamon", "Orange Blossom", "Caraway"],
-      "base": ["Vanilla", "Tonka Bean", "Amber", "Sandalwood", "Cedar"]
+      "top": [
+        "Lavender",
+        "Mint",
+        "Cardamom",
+        "Bergamot",
+        "Artemisia"
+      ],
+      "heart": [
+        "Cinnamon",
+        "Orange Blossom",
+        "Caraway"
+      ],
+      "base": [
+        "Vanilla",
+        "Tonka Bean",
+        "Amber",
+        "Sandalwood",
+        "Cedar"
+      ]
     },
-    "stockQuantity": 2,
     "accords": [
       "aromatic",
       "vanilla",
@@ -166,30 +238,46 @@
       "cinnamon"
     ],
     "year": 1995,
-    "perfumers": ["Francis Kurkdjian"],
+    "perfumers": [
+      "Francis Kurkdjian"
+    ],
     "longevity": "Long Lasting",
-    "sillage": "Strong"
+    "sillage": "Strong",
+    "rating": 3.96,
+    "popularity": "Very high"
   },
   {
-    "id": "versace-eros-edp",
+    "id": "Versace-Eros",
     "brand": "Versace",
     "name": "Eros",
     "concentration": "Eau de Toilette",
-    "sizeMl": null,
     "gender": "men",
     "category": "designer",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "available",
     "visible": true,
     "featured": false,
     "badges": [],
-    "image": "/images/products/versace-eros-edp.webp",
     "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 100,
+        "stockQuantity": 3,
+        "price": 2299,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/Versace-Eros.webp",
     "notes": {
-      "top": ["Mint", "Green Apple", "Lemon"],
-      "heart": ["Tonka Bean", "Ambroxan", "Geranium"],
+      "top": [
+        "Mint",
+        "Green Apple",
+        "Lemon"
+      ],
+      "heart": [
+        "Tonka Bean",
+        "Ambroxan",
+        "Geranium"
+      ],
       "base": [
         "Madagascar Vanilla",
         "Virginian Cedar",
@@ -198,7 +286,6 @@
         "Oakmoss"
       ]
     },
-    "stockQuantity": 3,
     "accords": [
       "vanilla",
       "aromatic",
@@ -213,57 +300,90 @@
       "fresh"
     ],
     "year": 2012,
-    "perfumers": ["Aurélien Guichard"],
+    "perfumers": [
+      "Aurélien Guichard"
+    ],
     "longevity": "Long Lasting",
-    "sillage": "Strong"
+    "sillage": "Strong",
+    "rating": 4.08,
+    "popularity": "Very high"
   },
   {
     "id": "yves-saint-laurent-y-edp",
     "brand": "Yves Saint Laurent",
     "name": "Y",
     "concentration": "Eau de Parfum",
-    "sizeMl": null,
     "gender": "men",
     "category": "designer",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "available",
     "visible": true,
     "featured": true,
-    "badges": ["destacado"],
-    "image": "/images/products/yves-saint-laurent-y-edp.png",
+    "badges": [
+      "destacado"
+    ],
     "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 100,
+        "stockQuantity": 3,
+        "price": 2499,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/yves-saint-laurent-y-edp.png",
     "notes": {
-      "top": ["Apple", "Ginger", "Bergamot", "Aldehydes"],
-      "heart": ["Sage", "Geranium", "Juniper Berries", "Lavender"],
-      "base": ["Amberwood", "Cedar", "Tonka Bean", "Olibanum"]
-    },
-    "stockQuantity": 3
+      "top": [
+        "Apple",
+        "Ginger",
+        "Bergamot",
+        "Aldehydes"
+      ],
+      "heart": [
+        "Sage",
+        "Geranium",
+        "Juniper Berries",
+        "Lavender"
+      ],
+      "base": [
+        "Amberwood",
+        "Cedar",
+        "Tonka Bean",
+        "Olibanum"
+      ]
+    }
   },
   {
-    "id": "azzaro-the-most-wanted-edp-intense",
+    "id": "Azzaro-The-Most-Wanted",
     "brand": "Azzaro",
     "name": "The Most Wanted",
     "concentration": "Eau de Parfum Intense",
-    "sizeMl": null,
     "gender": "men",
     "category": "designer",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "low_stock",
     "visible": true,
     "featured": false,
     "badges": [],
-    "image": "/images/products/azzaro-the-most-wanted-edp-intense.webp",
     "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 100,
+        "stockQuantity": 1,
+        "price": null,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/Azzaro-The-Most-Wanted.webp",
     "notes": {
-      "top": ["Cardamom"],
-      "heart": ["Toffee"],
-      "base": ["Amberwood"]
+      "top": [
+        "Cardamom"
+      ],
+      "heart": [
+        "Toffee"
+      ],
+      "base": [
+        "Amberwood"
+      ]
     },
-    "stockQuantity": 1,
     "accords": [
       "warm spicy",
       "amber",
@@ -280,31 +400,48 @@
       "Shyamala Maisondieu"
     ],
     "longevity": "Long Lasting",
-    "sillage": "Strong"
+    "sillage": "Strong",
+    "rating": 3.48,
+    "popularity": "Very high"
   },
   {
-    "id": "valentino-born-in-roma-coral-fantasy",
+    "id": "Valentino-Uomo-Born-In-Roma-Coral-Fantasy",
     "brand": "Valentino",
     "name": "Born in Roma Coral Fantasy",
     "concentration": "Eau de Toilette",
-    "sizeMl": null,
     "gender": "men",
     "category": "designer",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "low_stock",
     "visible": true,
     "featured": false,
     "badges": [],
-    "image": "/images/products/valentino-born-in-roma-coral-fantasy.webp",
     "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 100,
+        "stockQuantity": 2,
+        "price": 2099,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/Valentino-Uomo-Born-In-Roma-Coral-Fantasy.webp",
     "notes": {
-      "top": ["Red Apple", "Cardamom", "Calabrian bergamot"],
-      "heart": ["Lavender", "Bourbon Geranium", "Clary Sage"],
-      "base": ["Tobacco Leaf", "Patchouli", "Haitian Vetiver"]
+      "top": [
+        "Red Apple",
+        "Cardamom",
+        "Calabrian bergamot"
+      ],
+      "heart": [
+        "Lavender",
+        "Bourbon Geranium",
+        "Clary Sage"
+      ],
+      "base": [
+        "Tobacco Leaf",
+        "Patchouli",
+        "Haitian Vetiver"
+      ]
     },
-    "stockQuantity": 2,
     "accords": [
       "aromatic",
       "fruity",
@@ -318,33 +455,55 @@
       "patchouli"
     ],
     "year": 2022,
-    "perfumers": ["Jean-Christophe Hérault", "Nicolas Beaulieu"],
+    "perfumers": [
+      "Jean-Christophe Hérault",
+      "Nicolas Beaulieu"
+    ],
     "longevity": "Long Lasting",
-    "sillage": "Moderate"
+    "sillage": "Moderate",
+    "rating": 4.09,
+    "popularity": "Very high"
   },
   {
-    "id": "emporio-armani-stronger-with-you-intensely",
+    "id": "Emporio-Armani-Stronger-With-You-Intensely",
     "brand": "Emporio Armani",
     "name": "Stronger With You Intensely",
     "concentration": "Eau de Parfum",
-    "sizeMl": null,
     "gender": "men",
     "category": "designer",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "available",
     "visible": true,
     "featured": false,
     "badges": [],
-    "image": "/images/products/emporio-armani-stronger-with-you-intensely.webp",
     "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 100,
+        "stockQuantity": 3,
+        "price": 2199,
+        "salePrice": 1860
+      }
+    ],
+  "image": "/images/products/Emporio-Armani-Stronger-With-You-Intensely.webp",
     "notes": {
-      "top": ["Pink Pepper", "Juniper", "Violet"],
-      "heart": ["Toffee", "Cinnamon", "Lavender", "Sage"],
-      "base": ["Vanilla", "Amber", "Tonka Bean", "Suede"]
+      "top": [
+        "Pink Pepper",
+        "Juniper",
+        "Violet"
+      ],
+      "heart": [
+        "Toffee",
+        "Cinnamon",
+        "Lavender",
+        "Sage"
+      ],
+      "base": [
+        "Vanilla",
+        "Amber",
+        "Tonka Bean",
+        "Suede"
+      ]
     },
-    "stockQuantity": 3,
     "accords": [
       "vanilla",
       "gourmand",
@@ -360,31 +519,42 @@
     "year": 2019,
     "perfumers": [],
     "longevity": "Long Lasting",
-    "sillage": "Strong"
+    "sillage": "Strong",
+    "rating": 4.16,
+    "popularity": "Very high"
   },
   {
-    "id": "jean-paul-gaultier-le-beau",
+    "id": "Jean-Paul-Gaultier-Le-Beau",
     "brand": "Jean Paul Gaultier",
     "name": "Le Beau",
     "concentration": "Eau de Toilette",
-    "sizeMl": null,
     "gender": "men",
     "category": "designer",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "low_stock",
     "visible": true,
     "featured": false,
     "badges": [],
-    "image": "/images/products/jean-paul-gaultier-le-beau.webp",
     "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 125,
+        "stockQuantity": 2,
+        "price": null,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/Jean-Paul-Gaultier-Le-Beau.webp",
     "notes": {
-      "top": ["Bergamot"],
-      "heart": ["Coconut"],
-      "base": ["Tonka Bean"]
+      "top": [
+        "Bergamot"
+      ],
+      "heart": [
+        "Coconut"
+      ],
+      "base": [
+        "Tonka Bean"
+      ]
     },
-    "stockQuantity": 2,
     "accords": [
       "coconut",
       "vanilla",
@@ -399,33 +569,53 @@
       "nutty"
     ],
     "year": 2019,
-    "perfumers": ["Quentin Bisch", "Sonia Constant"],
+    "perfumers": [
+      "Quentin Bisch",
+      "Sonia Constant"
+    ],
     "longevity": "Long Lasting",
-    "sillage": "Moderate"
+    "sillage": "Moderate",
+    "rating": 3.83,
+    "popularity": "Very high"
   },
   {
-    "id": "emporio-armani-stronger-with-you-absolutely",
+    "id": "Emporio-Armani-Stronger-With-You-Absolutely",
     "brand": "Emporio Armani",
     "name": "Stronger With You Absolutely",
     "concentration": "Eau de Parfum",
-    "sizeMl": null,
     "gender": "men",
     "category": "designer",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "low_stock",
     "visible": true,
     "featured": false,
     "badges": [],
-    "image": "/images/products/emporio-armani-stronger-with-you-absolutely.webp",
     "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 100,
+        "stockQuantity": 2,
+        "price": 1899,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/Emporio-Armani-Stronger-With-You-Absolutely.webp",
     "notes": {
-      "top": ["Rum", "elemi", "Bergamot"],
-      "heart": ["Lavender", "Davana"],
-      "base": ["Madagascar Vanilla", "Chestnut", "Cedar", "Patchouli"]
+      "top": [
+        "Rum",
+        "elemi",
+        "Bergamot"
+      ],
+      "heart": [
+        "Lavender",
+        "Davana"
+      ],
+      "base": [
+        "Madagascar Vanilla",
+        "Chestnut",
+        "Cedar",
+        "Patchouli"
+      ]
     },
-    "stockQuantity": 2,
     "accords": [
       "vanilla",
       "woody",
@@ -440,62 +630,108 @@
       "sweet"
     ],
     "year": 2021,
-    "perfumers": ["Cecile Matton"],
+    "perfumers": [
+      "Cecile Matton"
+    ],
     "longevity": "Long Lasting",
-    "sillage": "Strong"
+    "sillage": "Strong",
+    "rating": 4.23,
+    "popularity": "Very high"
   },
   {
-    "id": "louis-vuitton-imagination",
+    "id": "imagination-louis-vuitton-for-men",
     "brand": "Louis Vuitton",
     "name": "Imagination",
     "concentration": "Eau de Parfum",
-    "sizeMl": null,
     "gender": "men",
     "category": "designer",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "low_stock",
     "visible": true,
     "featured": false,
     "badges": [],
-    "image": "/images/products/louis-vuitton-imagination.webp",
     "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 100,
+        "stockQuantity": 1,
+        "price": 6499,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/imagination-louis-vuitton-for-men.webp",
     "notes": {
-      "top": ["Citron", "Calabrian bergamot", "Sicilian Orange"],
-      "heart": ["Tunisian Neroli", "Nigerian Ginger", "Ceylon Cinnamon"],
-      "base": ["Chinese Black Tea", "Ambroxan", "Guaiac Wood", "Olibanum"]
+      "top": [
+        "Citron",
+        "Calabrian bergamot",
+        "Sicilian Orange"
+      ],
+      "heart": [
+        "Tunisian Neroli",
+        "Nigerian Ginger",
+        "Ceylon Cinnamon"
+      ],
+      "base": [
+        "Chinese Black Tea",
+        "Ambroxan",
+        "Guaiac Wood",
+        "Olibanum"
+      ]
     },
-    "stockQuantity": 1,
-    "accords": ["citrus", "fresh spicy", "fresh", "green", "amber"],
+    "accords": [
+      "citrus",
+      "fresh spicy",
+      "fresh",
+      "green",
+      "amber"
+    ],
     "year": 2021,
-    "perfumers": ["Jacques Cavallier Belletrud"],
+    "perfumers": [
+      "Jacques Cavallier Belletrud"
+    ],
     "longevity": "Long Lasting",
-    "sillage": "Moderate"
+    "sillage": "Moderate",
+    "rating": 4.2,
+    "popularity": "Very high"
   },
   {
-    "id": "louis-vuitton-limmensite",
+    "id": "Louis-Vuitton-L'Immensite",
     "brand": "Louis Vuitton",
     "name": "L'Immensité",
     "concentration": "Eau de Parfum",
-    "sizeMl": null,
     "gender": "men",
     "category": "designer",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "low_stock",
     "visible": true,
     "featured": false,
     "badges": [],
-    "image": "/images/products/louis-vuitton-limmensite.webp",
     "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 100,
+        "stockQuantity": 1,
+        "price": 6499,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/Louis-Vuitton-L-Immensite.webp",
     "notes": {
-      "top": ["Grapefruit", "Ginger", "Bergamot"],
-      "heart": ["Water Notes", "Sage", "Rosemary", "Geranium"],
-      "base": ["Ambroxan", "Amber", "Labdanum"]
+      "top": [
+        "Grapefruit",
+        "Ginger",
+        "Bergamot"
+      ],
+      "heart": [
+        "Water Notes",
+        "Sage",
+        "Rosemary",
+        "Geranium"
+      ],
+      "base": [
+        "Ambroxan",
+        "Amber",
+        "Labdanum"
+      ]
     },
-    "stockQuantity": 1,
     "accords": [
       "citrus",
       "aromatic",
@@ -509,29 +745,44 @@
       "woody"
     ],
     "year": 2018,
-    "perfumers": ["Jacques Cavallier Belletrud"],
+    "perfumers": [
+      "Jacques Cavallier Belletrud"
+    ],
     "longevity": "Long Lasting",
-    "sillage": "Moderate"
+    "sillage": "Moderate",
+    "rating": 4.06,
+    "popularity": "Very high"
   },
   {
     "id": "carolina-herrera-good-girl-edp",
     "brand": "Carolina Herrera",
     "name": "Good Girl",
     "concentration": "Eau de Parfum",
-    "sizeMl": null,
     "gender": "women",
     "category": "designer",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "available",
     "visible": true,
     "featured": true,
-    "badges": ["destacado"],
-    "image": "/images/products/carolina-herrera-good-girl-edp.webp",
+    "badges": [
+      "destacado"
+    ],
     "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 80,
+        "stockQuantity": 3,
+        "price": null,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/carolina-herrera-good-girl-edp.webp",
     "notes": {
-      "top": ["Almond", "Coffee", "Lemon", "Bergamot"],
+      "top": [
+        "Almond",
+        "Coffee",
+        "Lemon",
+        "Bergamot"
+      ],
       "heart": [
         "Tuberose",
         "Jasmine",
@@ -553,7 +804,6 @@
         "Cedar"
       ]
     },
-    "stockQuantity": 3,
     "accords": [
       "sweet",
       "gourmand",
@@ -571,28 +821,47 @@
     "sillage": "Strong"
   },
   {
-    "id": "yves-saint-laurent-libre-edp",
+    "id": "Libre-Yves-Saint-Laurent",
     "brand": "Yves Saint Laurent",
     "name": "Libre",
     "concentration": "Eau de Parfum",
-    "sizeMl": null,
     "gender": "women",
     "category": "designer",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "available",
     "visible": true,
     "featured": true,
-    "badges": ["destacado"],
-    "image": "/images/products/yves-saint-laurent-libre-edp.webp",
+    "badges": [
+      "destacado"
+    ],
     "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 90,
+        "stockQuantity": 6,
+        "price": 1899,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/Libre-Yves-Saint-Laurent.webp",
     "notes": {
-      "top": ["Lavender", "Mandarin Orange", "Black Currant", "Petitgrain"],
-      "heart": ["Lavender", "Orange Blossom", "Jasmine"],
-      "base": ["Madagascar Vanilla", "Musk", "Cedar", "Ambergris"]
+      "top": [
+        "Lavender",
+        "Mandarin Orange",
+        "Black Currant",
+        "Petitgrain"
+      ],
+      "heart": [
+        "Lavender",
+        "Orange Blossom",
+        "Jasmine"
+      ],
+      "base": [
+        "Madagascar Vanilla",
+        "Musk",
+        "Cedar",
+        "Ambergris"
+      ]
     },
-    "stockQuantity": 6,
     "accords": [
       "white floral",
       "citrus",
@@ -606,33 +875,55 @@
       "musky"
     ],
     "year": 2019,
-    "perfumers": ["Anne Flipo", "Carlos Benaïm"],
+    "perfumers": [
+      "Anne Flipo",
+      "Carlos Benaïm"
+    ],
     "longevity": "Long Lasting",
-    "sillage": "Strong"
+    "sillage": "Strong",
+    "rating": 4.08,
+    "popularity": "Very high"
   },
   {
-    "id": "prada-paradoxe-intense-edp",
+    "id": "Prada-Paradoxe-Intense",
     "brand": "Prada",
     "name": "Paradoxe Intense",
     "concentration": "Eau de Parfum",
-    "sizeMl": null,
     "gender": "women",
     "category": "designer",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "low_stock",
     "visible": true,
     "featured": false,
     "badges": [],
-    "image": "/images/products/prada-paradoxe-intense-edp.webp",
     "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 90,
+        "stockQuantity": 1,
+        "price": 2299,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/Prada-Paradoxe-Intense.webp",
     "notes": {
-      "top": ["Pear", "Neroli", "Bergamot"],
-      "heart": ["Moss", "Jasmine", "Neroli Essence"],
-      "base": ["Bourbon Vanilla", "Vanilla", "Amber", "Ambrofix™", "Serenolide"]
+      "top": [
+        "Pear",
+        "Neroli",
+        "Bergamot"
+      ],
+      "heart": [
+        "Moss",
+        "Jasmine",
+        "Neroli Essence"
+      ],
+      "base": [
+        "Bourbon Vanilla",
+        "Vanilla",
+        "Amber",
+        "Ambrofix™",
+        "Serenolide"
+      ]
     },
-    "stockQuantity": 1,
     "accords": [
       "white floral",
       "vanilla",
@@ -652,31 +943,47 @@
       "Shyamala Maisondieu"
     ],
     "longevity": "Long Lasting",
-    "sillage": "Strong"
+    "sillage": "Strong",
+    "rating": 4.06,
+    "popularity": "Very high"
   },
   {
-    "id": "tom-ford-tobacco-vanille",
+    "id": "Tom-Ford-Tobacco-Vanille",
     "brand": "Tom Ford",
     "name": "Tobacco Vanille",
     "concentration": "Eau de Parfum",
-    "sizeMl": null,
     "gender": "unisex",
     "category": "designer",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "low_stock",
     "visible": true,
     "featured": false,
     "badges": [],
-    "image": "/images/products/tom-ford-tobacco-vanille.webp",
     "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 100,
+        "stockQuantity": 2,
+        "price": 5199,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/Tom-Ford-Tobacco-Vanille.webp",
     "notes": {
-      "top": ["Tobacco Leaf", "Spicy Notes"],
-      "heart": ["Vanilla", "Cacao", "Tonka Bean", "Tobacco Blossom"],
-      "base": ["Dried Fruits", "Woody Notes"]
+      "top": [
+        "Tobacco Leaf",
+        "Spicy Notes"
+      ],
+      "heart": [
+        "Vanilla",
+        "Cacao",
+        "Tonka Bean",
+        "Tobacco Blossom"
+      ],
+      "base": [
+        "Dried Fruits",
+        "Woody Notes"
+      ]
     },
-    "stockQuantity": 2,
     "accords": [
       "vanilla",
       "gourmand",
@@ -689,33 +996,53 @@
       "powdery"
     ],
     "year": 2007,
-    "perfumers": ["Olivier Gillotin"],
+    "perfumers": [
+      "Olivier Gillotin"
+    ],
     "longevity": "Long Lasting",
-    "sillage": "Strong"
+    "sillage": "Strong",
+    "rating": 4.01,
+    "popularity": "Very high"
   },
   {
-    "id": "maison-francis-kurkdjian-baccarat-rouge-540",
+    "id": "Maison-Francis-Kurkdjian-Baccarat-Rouge-540-1",
     "brand": "Maison Francis Kurkdjian",
     "name": "Baccarat Rouge 540",
     "concentration": "Eau de Parfum",
-    "sizeMl": null,
     "gender": "unisex",
     "category": "niche",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "low_stock",
     "visible": true,
     "featured": false,
     "badges": [],
-    "image": "/images/products/maison-francis-kurkdjian-baccarat-rouge-540.webp",
     "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 70,
+        "stockQuantity": 1,
+        "price": null,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/Maison-Francis-Kurkdjian-Baccarat-Rouge-540-1.webp",
     "notes": {
-      "top": ["Saffron", "Jasmine"],
-      "heart": ["Amberwood", "Ambergris", "Hedione"],
-      "base": ["Fir Resin", "Cedar", "Sugar", "Ambroxan", "Oakmoss"]
+      "top": [
+        "Saffron",
+        "Jasmine"
+      ],
+      "heart": [
+        "Amberwood",
+        "Ambergris",
+        "Hedione"
+      ],
+      "base": [
+        "Fir Resin",
+        "Cedar",
+        "Sugar",
+        "Ambroxan",
+        "Oakmoss"
+      ]
     },
-    "stockQuantity": 1,
     "accords": [
       "woody",
       "amber",
@@ -731,27 +1058,36 @@
     "year": 2015,
     "perfumers": [],
     "longevity": "Long Lasting",
-    "sillage": "Strong"
+    "sillage": "Strong",
+    "rating": 3.75,
+    "popularity": "Very high"
   },
   {
-    "id": "creed-aventus",
+    "id": "Creed-Aventus",
     "brand": "Creed",
     "name": "Aventus",
     "concentration": "Eau de Parfum",
-    "sizeMl": null,
     "gender": "men",
     "category": "niche",
-    "price": null,
-    "salePrice": null,
-    "currency": "MXN",
-    "status": "low_stock",
     "visible": true,
     "featured": false,
     "badges": [],
-    "image": "/images/products/creed-aventus.webp",
     "description": "",
-    "notes": { "top": [], "heart": [], "base": [] },
-    "stockQuantity": 1,
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 100,
+        "stockQuantity": 1,
+        "price": null,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/Creed-Aventus.webp",
+    "notes": {
+      "top": [],
+      "heart": [],
+      "base": []
+    },
     "accords": [
       "Fruity",
       "Sweet",
@@ -765,6 +1101,8 @@
       "Mossy"
     ],
     "longevity": "Moderate",
-    "sillage": "Moderate"
+    "sillage": "Moderate",
+    "rating": 4.13,
+    "popularity": "Very high"
   }
 ]

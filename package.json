@@ -5,8 +5,8 @@
   "packageManager": "pnpm@12.3.4",
   "scripts": {
     "dev": "next dev",
-    "sync:perfume-images": "node --env-file-if-exists=.env.development.local scripts/sync-perfume-images.mjs",
-    "sync:perfume-catalog": "node --env-file-if-exists=.env.development.local scripts/sync-perfume-images.mjs",
+    "sync:perfume-images": "node --env-file-if-exists=.env --env-file-if-exists=.env.development.local scripts/sync-perfume-images.mjs",
+    "sync:perfume-catalog": "node --env-file-if-exists=.env --env-file-if-exists=.env.development.local scripts/sync-perfume-images.mjs",
     "build": "next build",
     "start": "next start"
   },

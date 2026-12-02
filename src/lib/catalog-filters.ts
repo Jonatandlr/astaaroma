@@ -1,5 +1,5 @@
 import type { Availability, Category, Gender, Product } from '@/src/types/product'
-import { currentPrice, discountPercent } from '@/src/lib/catalog'
+import { bestDiscount, lowestPrice, productStatus } from '@/src/lib/catalog'
 
 export type SortOption = 'featured' | 'price-asc' | 'price-desc' | 'alphabetical'
 
@@ -34,13 +34,13 @@ function matchesFilters(product: Product, filters: CatalogFilters) {
     && (filters.gender === 'all' || product.gender === filters.gender)
     && (filters.brand === 'all' || product.brand === filters.brand)
     && (filters.category === 'all' || product.category === filters.category)
-    && (filters.availability === 'all' || product.status === filters.availability)
-    && (!filters.offersOnly || discountPercent(product) !== null)
+    && (filters.availability === 'all' || productStatus(product) === filters.availability)
+    && (!filters.offersOnly || bestDiscount(product) !== null)
 }
 
 const sorters: Record<SortOption, (a: Product, b: Product) => number> = {
-  'price-asc': (a, b) => (currentPrice(a) ?? Infinity) - (currentPrice(b) ?? Infinity),
-  'price-desc': (a, b) => (currentPrice(b) ?? -Infinity) - (currentPrice(a) ?? -Infinity),
+  'price-asc': (a, b) => (lowestPrice(a) ?? Infinity) - (lowestPrice(b) ?? Infinity),
+  'price-desc': (a, b) => (lowestPrice(b) ?? -Infinity) - (lowestPrice(a) ?? -Infinity),
   alphabetical: (a, b) => a.name.localeCompare(b.name, 'es'),
   featured: (a, b) => Number(b.featured) - Number(a.featured),
 }
