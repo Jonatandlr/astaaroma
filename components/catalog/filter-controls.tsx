@@ -34,6 +34,7 @@ export function FilterControls({ filters, setFilter }: FilterControlsProps) {
       </FilterSelect>
 
       <FilterSelect label="Ordenar" className="sort-select" value={filters.sort} onChange={(value) => setFilter('sort', value as SortOption)}>
+        <option value="brand">Marca (A–Z)</option>
         <option value="featured">Destacados</option>
         <option value="price-asc">Precio: menor a mayor</option>
         <option value="price-desc">Precio: mayor a menor</option>

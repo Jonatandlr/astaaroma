@@ -233,7 +233,7 @@
     "variants": [
       {
         "sizeMl": 100,
-        "stockQuantity": 3,
+        "stockQuantity": 5,
         "price": 2299,
         "salePrice": null
       }
@@ -1083,5 +1083,221 @@
     "sillage": "Moderate",
     "rating": 4.13,
     "popularity": "Very high"
+  },
+  {
+    "id": "the-most-wanted-parfum-azzaro-for-men",
+    "brand": "Azzaro",
+    "name": "The Most Wanted Parfum",
+    "concentration": "Parfum",
+    "gender": "men",
+    "category": "designer",
+    "visible": true,
+    "featured": false,
+    "badges": [],
+    "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 100,
+        "stockQuantity": 1,
+        "price": 2199,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/the-most-wanted-parfum-azzaro-for-men.webp",
+    "notes": {
+      "top": [
+        "Ginger"
+      ],
+      "heart": [
+        "Woodsy Notes"
+      ],
+      "base": [
+        "Bourbon Vanilla"
+      ]
+    },
+    "accords": [
+      "vanilla",
+      "woody",
+      "fresh spicy",
+      "powdery",
+      "fresh"
+    ],
+    "year": 2022,
+    "perfumers": [
+      "Michel Girard",
+      "Nadège Le Garlantezec",
+      "Roxanne Kirkpatrick",
+      "Shyamala Maisondieu"
+    ],
+    "longevity": "Long Lasting",
+    "sillage": "Moderate",
+    "rating": 3.94,
+    "popularity": "Very high"
+  },
+  {
+    "id": "Lattafa-Yara-Elixir",
+    "brand": "Lattafa",
+    "name": "Yara Elixir",
+    "concentration": "Eau de Parfum",
+    "gender": "women",
+    "category": "designer",
+    "visible": true,
+    "featured": false,
+    "badges": [],
+    "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 100,
+        "stockQuantity": 2,
+        "price": 1000,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/Lattafa-Yara-Elixir.webp",
+    "notes": {
+      "top": [
+        "Strawberry S’mores",
+        "Black Currant"
+      ],
+      "heart": [
+        "Jasmine",
+        "Orange Blossom"
+      ],
+      "base": [
+        "Vanilla",
+        "Caramel",
+        "Amber",
+        "Musk"
+      ]
+    },
+    "accords": [
+      "vanilla",
+      "caramel",
+      "sweet",
+      "white floral",
+      "powdery",
+      "fruity",
+      "amber",
+      "musky",
+      "soft spicy",
+      "animalic"
+    ],
+    "year": 2025,
+    "perfumers": [],
+    "longevity": "Moderate",
+    "sillage": "Moderate",
+    "rating": 4.24,
+    "popularity": "Not popular"
+  },
+  {
+    "id": "212-Vip-Black",
+    "brand": "Carolina Herrera",
+    "name": "212 VIP Black",
+    "concentration": "Eau de Parfum",
+    "gender": "men",
+    "category": "designer",
+    "visible": true,
+    "featured": false,
+    "badges": [],
+    "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 100,
+        "stockQuantity": 0,
+        "price": 1699,
+        "salePrice": null
+      },
+      {
+        "sizeMl": 100,
+        "stockQuantity": 2,
+        "price": 1499,
+        "salePrice": null,
+        "tester": true
+      }
+    ],
+    "image": "/images/products/212-Vip-Black.webp",
+    "notes": {
+      "top": [
+        "Absinthe",
+        "Anise",
+        "Fennel"
+      ],
+      "heart": [
+        "Lavender"
+      ],
+      "base": [
+        "Black Vanilla Husk",
+        "Musk"
+      ]
+    },
+    "accords": [
+      "aromatic",
+      "vanilla",
+      "soft spicy",
+      "anis",
+      "lavender",
+      "musky",
+      "powdery",
+      "bitter",
+      "sweet"
+    ],
+    "year": 2017,
+    "perfumers": [
+      "Anne Flipo",
+      "Carlos Benaïm"
+    ],
+    "longevity": "Long Lasting",
+    "sillage": "Moderate",
+    "rating": 3.98,
+    "popularity": "Very high"
+  },
+  {
+    "id": "Valentino-Uomo-Born-In-Roma-Extradose",
+    "brand": "Valentino",
+    "name": "Born in Roma Extradose Uomo",
+    "concentration": "Parfum",
+    "gender": "men",
+    "category": "designer",
+    "visible": true,
+    "featured": false,
+    "badges": [],
+    "description": "",
+    "currency": "MXN",
+    "variants": [
+      {
+        "sizeMl": 100,
+        "stockQuantity": 1,
+        "price": 2999,
+        "salePrice": null
+      }
+    ],
+    "image": "/images/products/Valentino-Uomo-Born-In-Roma-Extradose.webp",
+    "notes": {
+      "top": [
+        "Spicy Notes"
+      ],
+      "heart": [
+        "Wild Lavender"
+      ],
+      "base": [
+        "Woody Notes"
+      ]
+    },
+    "accords": [
+      "lavender",
+      "woody",
+      "warm spicy",
+      "aromatic",
+      "fresh spicy"
+    ],
+    "year": null,
+    "perfumers": [],
+    "longevity": "Long Lasting",
+    "sillage": "Strong",
+    "rating": 4.04,
+    "popularity": "High"
   }
 ]

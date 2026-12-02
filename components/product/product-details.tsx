@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import { MessageCircle, X } from 'lucide-react'
 import type { Product, ProductVariant } from '@/src/types/product'
-import { sortedVariants, variantStatus } from '@/src/lib/catalog'
+import { sortedVariants, variantLabel, variantStatus } from '@/src/lib/catalog'
 import { translateAccord, translatePerformance, translatePopularity } from '@/src/lib/labels'
 import { productFullName, store } from '@/src/lib/products'
 import { AvailabilityBadge } from '@/components/shared/availability-badge'
@@ -30,7 +30,7 @@ export function ProductDetails({ product, onClose }: ProductDetailsProps) {
     Math.max(0, variants.findIndex((variant) => variantStatus(variant) !== 'out_of_stock')))
   const variant = variants[selectedIndex]
   const status = variantStatus(variant)
-  const concentration = variants.length === 1 ? [product.concentration, `${variant.sizeMl} ml`] : [product.concentration]
+  const concentration = variants.length === 1 ? [product.concentration, variantLabel(variant)] : [product.concentration]
 
   return (
     <div
@@ -89,14 +89,14 @@ function SizeSelector({ variants, selectedIndex, onSelect }: SizeSelectorProps) 
     <div className="size-options" role="radiogroup" aria-label="Presentación">
       {variants.map((variant, index) => (
         <button
-          key={variant.sizeMl}
+          key={variantLabel(variant)}
           type="button"
           role="radio"
           aria-checked={index === selectedIndex}
           className={`${index === selectedIndex ? 'is-active' : ''}${variantStatus(variant) === 'out_of_stock' ? ' is-out' : ''}`}
           onClick={() => onSelect(index)}
         >
-          {variant.sizeMl} ml
+          {variantLabel(variant)}
         </button>
       ))}
     </div>

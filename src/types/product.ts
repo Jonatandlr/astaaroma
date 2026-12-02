@@ -11,6 +11,8 @@ export interface ProductVariant {
   salePrice: number | null
   /** Solo para forzar 'coming_soon'; si no se pone, se calcula con stockQuantity. */
   status?: Availability
+  /** Tester: mismo perfume, sin caja/tapa de venta, normalmente más barato. */
+  tester?: boolean
 }
 
 export interface Product {

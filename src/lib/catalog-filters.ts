@@ -1,7 +1,7 @@
 import type { Availability, Category, Gender, Product } from '@/src/types/product'
 import { bestDiscount, lowestPrice, productStatus } from '@/src/lib/catalog'
 
-export type SortOption = 'featured' | 'price-asc' | 'price-desc' | 'alphabetical'
+export type SortOption = 'brand' | 'featured' | 'price-asc' | 'price-desc' | 'alphabetical'
 
 export interface CatalogFilters {
   query: string
@@ -20,7 +20,7 @@ export const defaultFilters: CatalogFilters = {
   category: 'all',
   availability: 'all',
   offersOnly: false,
-  sort: 'featured',
+  sort: 'brand',
 }
 
 function matchesSearch(product: Product, query: string) {
@@ -38,11 +38,16 @@ function matchesFilters(product: Product, filters: CatalogFilters) {
     && (!filters.offersOnly || bestDiscount(product) !== null)
 }
 
+const byBrandThenName = (a: Product, b: Product) =>
+  a.brand.localeCompare(b.brand, 'es') || a.name.localeCompare(b.name, 'es')
+
 const sorters: Record<SortOption, (a: Product, b: Product) => number> = {
+  /** Agrupa por marca (A–Z) y dentro de cada marca por nombre, sin importar el orden del JSON. */
+  brand: byBrandThenName,
   'price-asc': (a, b) => (lowestPrice(a) ?? Infinity) - (lowestPrice(b) ?? Infinity),
   'price-desc': (a, b) => (lowestPrice(b) ?? -Infinity) - (lowestPrice(a) ?? -Infinity),
   alphabetical: (a, b) => a.name.localeCompare(b.name, 'es'),
-  featured: (a, b) => Number(b.featured) - Number(a.featured),
+  featured: (a, b) => Number(b.featured) - Number(a.featured) || byBrandThenName(a, b),
 }
 
 /** Función pura: aplica búsqueda + filtros + orden. */

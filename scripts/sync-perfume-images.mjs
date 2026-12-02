@@ -48,6 +48,10 @@ const fragranceQueries = {
   'Tom-Ford-Tobacco-Vanille': { query: 'Tom Ford Tobacco Vanille Eau de Parfum' },
   'baccarat-rouge-540-extrait-de-parfum-maison-francis-kurkdjian-unisex': { query: 'Baccarat Rouge 540 Extrait de Parfum' },
   'Creed-Aventus': { query: 'Creed Aventus', skipNotes: true, skipYear: true, skipPerfumers: true },
+  'the-most-wanted-parfum-azzaro-for-men': { query: 'Azzaro The Most Wanted Parfum' },
+  'Lattafa-Yara-Elixir': { query: 'Lattafa Yara Elixir' },
+  '212-Vip-Black': { query: '212 VIP Black' },
+  'Valentino-Uomo-Born-In-Roma-Extradose': { query: 'Valentino Uomo Born In Roma Extradose' },
   // Sin entrada correcta en Fragella (datos manuales):
   //   carolina-herrera-good-girl-edp, yves-saint-laurent-y-edp, jean-paul-gaultier-le-male-le-parfum
 }

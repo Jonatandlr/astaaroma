@@ -15,7 +15,7 @@ export const productFullName = (product: Product) => `${product.brand} ${product
 
 /** "60 · 100 ml" */
 export const sizesLabel = (product: Product) => {
-  const sizes = sortedVariants(product).map((variant) => variant.sizeMl)
+  const sizes = [...new Set(sortedVariants(product).map((variant) => variant.sizeMl))]
   return sizes.length ? `${sizes.join(' · ')} ml` : null
 }
 

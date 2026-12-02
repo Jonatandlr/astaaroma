@@ -44,8 +44,12 @@ export const bestDiscount = (product: Product) => {
   return discounts.length ? Math.max(...discounts) : null
 }
 
-/** Presentaciones ordenadas de menor a mayor tamaño. */
-export const sortedVariants = (product: Product) => [...product.variants].sort((a, b) => a.sizeMl - b.sizeMl)
+/** Presentaciones ordenadas de menor a mayor tamaño; con el mismo tamaño, la normal antes que el tester. */
+export const sortedVariants = (product: Product) =>
+  [...product.variants].sort((a, b) => a.sizeMl - b.sizeMl || Number(Boolean(a.tester)) - Number(Boolean(b.tester)))
+
+/** "100 ml" o "100 ml · Tester" */
+export const variantLabel = (variant: ProductVariant) => `${variant.sizeMl} ml${variant.tester ? ' · Tester' : ''}`
 
 export const formatPrice = (price: number) =>
   new Intl.NumberFormat('es-MX', { style: 'currency', currency: 'MXN', maximumFractionDigits: 0 }).format(price)
