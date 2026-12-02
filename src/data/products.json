@@ -183,10 +183,10 @@
     "popularity": "Very high"
   },
   {
-    "id": "Jean-Paul-Gaultier-Le-Male-Edt-1",
+    "id": "jean-paul-gaultier-le-male-le-parfum",
     "brand": "Jean Paul Gaultier",
-    "name": "Le Male",
-    "concentration": "Eau de Toilette",
+    "name": "Le Male Le Parfum",
+    "concentration": "Eau de Parfum",
     "gender": "men",
     "category": "designer",
     "visible": true,
@@ -202,55 +202,27 @@
         "salePrice": null
       }
     ],
-    "image": "/images/products/Jean-Paul-Gaultier-Le-Male-Edt-1.webp",
+    "image": "/images/products/jean-paul-gaultier-le-male-le-parfum.webp",
     "notes": {
       "top": [
-        "Lavender",
-        "Mint",
-        "Cardamom",
-        "Bergamot",
-        "Artemisia"
+        "Cardamom"
       ],
       "heart": [
-        "Cinnamon",
-        "Orange Blossom",
-        "Caraway"
+        "Lavender",
+        "Iris"
       ],
       "base": [
         "Vanilla",
-        "Tonka Bean",
-        "Amber",
-        "Sandalwood",
-        "Cedar"
+        "Woody Notes"
       ]
     },
-    "accords": [
-      "aromatic",
-      "vanilla",
-      "gourmand",
-      "fresh spicy",
-      "lavender",
-      "warm spicy",
-      "green",
-      "powdery",
-      "sweet",
-      "amber",
-      "cinnamon"
-    ],
-    "year": 1995,
-    "perfumers": [
-      "Francis Kurkdjian"
-    ],
-    "longevity": "Long Lasting",
-    "sillage": "Strong",
-    "rating": 3.96,
-    "popularity": "Very high"
+    "year": 2020
   },
   {
-    "id": "Versace-Eros",
+    "id": "eros-eau-de-parfum-versace-for-men",
     "brand": "Versace",
     "name": "Eros",
-    "concentration": "Eau de Toilette",
+    "concentration": "Eau de Parfum",
     "gender": "men",
     "category": "designer",
     "visible": true,
@@ -266,46 +238,45 @@
         "salePrice": null
       }
     ],
-    "image": "/images/products/Versace-Eros.webp",
+    "image": "/images/products/eros-eau-de-parfum-versace-for-men.webp",
     "notes": {
       "top": [
         "Mint",
-        "Green Apple",
-        "Lemon"
+        "Candy Apple",
+        "Lemon",
+        "Mandarin Orange"
       ],
       "heart": [
-        "Tonka Bean",
         "Ambroxan",
-        "Geranium"
+        "Geranium",
+        "Clary Sage"
       ],
       "base": [
-        "Madagascar Vanilla",
-        "Virginian Cedar",
-        "Atlas Cedar",
-        "Vetiver",
-        "Oakmoss"
+        "Vanilla",
+        "Cedar",
+        "Sandalwood",
+        "Bitter Orange",
+        "Patchouli",
+        "Leather"
       ]
     },
     "accords": [
-      "vanilla",
+      "citrus",
       "aromatic",
       "green",
-      "gourmand",
-      "fresh spicy",
-      "amber",
-      "fruity",
-      "citrus",
-      "sweet",
+      "vanilla",
       "woody",
-      "fresh"
+      "fresh spicy",
+      "fruity",
+      "powdery",
+      "amber",
+      "sweet"
     ],
-    "year": 2012,
-    "perfumers": [
-      "Aurélien Guichard"
-    ],
+    "year": 2020,
+    "perfumers": [],
     "longevity": "Long Lasting",
     "sillage": "Strong",
-    "rating": 4.08,
+    "rating": 4.07,
     "popularity": "Very high"
   },
   {
@@ -484,7 +455,7 @@
         "salePrice": 1860
       }
     ],
-  "image": "/images/products/Emporio-Armani-Stronger-With-You-Intensely.webp",
+    "image": "/images/products/Emporio-Armani-Stronger-With-You-Intensely.webp",
     "notes": {
       "top": [
         "Pink Pepper",
@@ -524,10 +495,10 @@
     "popularity": "Very high"
   },
   {
-    "id": "Jean-Paul-Gaultier-Le-Beau",
+    "id": "Jean-Paul-Gaultier-Le-Beau-Le-Parfum",
     "brand": "Jean Paul Gaultier",
-    "name": "Le Beau",
-    "concentration": "Eau de Toilette",
+    "name": "Le Beau Le Parfum",
+    "concentration": "Eau de Parfum",
     "gender": "men",
     "category": "designer",
     "visible": true,
@@ -543,38 +514,44 @@
         "salePrice": null
       }
     ],
-    "image": "/images/products/Jean-Paul-Gaultier-Le-Beau.webp",
+    "image": "/images/products/Jean-Paul-Gaultier-Le-Beau-Le-Parfum.webp",
     "notes": {
       "top": [
-        "Bergamot"
+        "Pineapple",
+        "Iris",
+        "Ginger",
+        "Cypress"
       ],
       "heart": [
-        "Coconut"
+        "Coconut",
+        "Woodsy Notes"
       ],
       "base": [
-        "Tonka Bean"
+        "Tonka Bean",
+        "Sandalwood",
+        "Amber",
+        "Ambergris"
       ]
     },
     "accords": [
-      "coconut",
-      "vanilla",
-      "gourmand",
       "sweet",
-      "citrus",
-      "lactonic",
-      "aromatic",
+      "woody",
+      "coconut",
+      "gourmand",
       "amber",
+      "vanilla",
       "tropical",
-      "fresh spicy",
-      "nutty"
+      "fruity",
+      "powdery",
+      "iris",
+      "lactonic"
     ],
-    "year": 2019,
+    "year": 2022,
     "perfumers": [
-      "Quentin Bisch",
-      "Sonia Constant"
+      "Quentin Bisch"
     ],
     "longevity": "Long Lasting",
-    "sillage": "Moderate",
+    "sillage": "Strong",
     "rating": 3.83,
     "popularity": "Very high"
   },
@@ -1005,10 +982,10 @@
     "popularity": "Very high"
   },
   {
-    "id": "Maison-Francis-Kurkdjian-Baccarat-Rouge-540-1",
+    "id": "baccarat-rouge-540-extrait-de-parfum-maison-francis-kurkdjian-unisex",
     "brand": "Maison Francis Kurkdjian",
     "name": "Baccarat Rouge 540",
-    "concentration": "Eau de Parfum",
+    "concentration": "Extrait de Parfum",
     "gender": "unisex",
     "category": "niche",
     "visible": true,
@@ -1024,42 +1001,44 @@
         "salePrice": null
       }
     ],
-    "image": "/images/products/Maison-Francis-Kurkdjian-Baccarat-Rouge-540-1.webp",
+    "image": "/images/products/baccarat-rouge-540-extrait-de-parfum-maison-francis-kurkdjian-unisex.webp",
     "notes": {
       "top": [
-        "Saffron",
-        "Jasmine"
+        "Bitter Almond",
+        "Saffron"
       ],
       "heart": [
-        "Amberwood",
-        "Ambergris",
-        "Hedione"
+        "Egyptian Jasmine",
+        "Virginia Cedar"
       ],
       "base": [
-        "Fir Resin",
-        "Cedar",
-        "Sugar",
+        "Ambergris",
+        "Woody Notes",
+        "Musk",
         "Ambroxan",
-        "Oakmoss"
+        "Cashmeran"
       ]
     },
     "accords": [
-      "woody",
       "amber",
+      "almond",
       "warm spicy",
-      "gourmand",
-      "fresh spicy",
-      "metallic",
-      "aromatic",
-      "white floral",
+      "woody",
+      "musky",
       "animalic",
-      "fresh"
+      "nutty",
+      "fruity",
+      "metallic",
+      "white floral",
+      "gourmand"
     ],
-    "year": 2015,
-    "perfumers": [],
+    "year": 2017,
+    "perfumers": [
+      "Francis Kurkdjian"
+    ],
     "longevity": "Long Lasting",
     "sillage": "Strong",
-    "rating": 3.75,
+    "rating": 4.12,
     "popularity": "Very high"
   },
   {

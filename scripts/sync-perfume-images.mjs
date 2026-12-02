@@ -27,27 +27,29 @@ if (!apiKey) {
  * Texto que se manda a la búsqueda de Fragella para cada producto (llave = id = _id de Fragella).
  * El resultado debe traer ese _id exacto dentro de los primeros 10; si no, ajusta el texto.
  * Opciones: skipNotes / skipYear / skipPerfumers → no usar esos datos de Fragella (si vienen mal).
+ *           skipImage → no descargar la foto (se conserva la que pongas a mano).
  * Los productos que no estén aquí se saltan (p. ej. los que Fragella no tiene).
  */
 const fragranceQueries = {
   'Valentino-Uomo-Born-In-Roma-Intense': { query: 'Valentino Uomo Born In Roma Intense Eau de Parfum' },
   'bleu-de-chanel-eau-de-parfum-chanel-for-men': { query: 'Chanel Bleu de Chanel Eau de Parfum men' },
   'Christian-Dior-Dior-Sauvage-Edp': { query: 'Dior Sauvage Eau de Parfum' },
-  'Jean-Paul-Gaultier-Le-Male-Edt-1': { query: 'Jean Paul Gaultier Le Male Eau de Toilette' },
-  'Versace-Eros': { query: 'Versace Eros Eau de Toilette men' },
+  'eros-eau-de-parfum-versace-for-men': { query: 'Versace Eros Eau de Parfum' },
   'Azzaro-The-Most-Wanted': { query: 'Azzaro The Most Wanted Eau de Parfum Intense' },
   'Valentino-Uomo-Born-In-Roma-Coral-Fantasy': { query: 'Valentino Uomo Born In Roma Coral Fantasy Eau de Toilette' },
   'Emporio-Armani-Stronger-With-You-Intensely': { query: 'Emporio Armani Stronger With You Intensely Eau de Parfum' },
-  'Jean-Paul-Gaultier-Le-Beau': { query: 'Jean Paul Gaultier Le Beau Eau de Toilette' },
+  'Jean-Paul-Gaultier-Le-Beau-Le-Parfum': { query: 'Jean Paul Gaultier Le Beau Le Parfum' },
   'Emporio-Armani-Stronger-With-You-Absolutely': { query: 'Emporio Armani Stronger With You Absolutely Eau de Parfum' },
   'imagination-louis-vuitton-for-men': { query: 'Louis Vuitton Imagination' },
-  "Louis-Vuitton-L'Immensite": { query: "Louis Vuitton L'Immensité Eau de Parfum men" },
+  // Fragella solo tiene fotos de un vial de muestra → foto manual
+  "Louis-Vuitton-L'Immensite": { query: "Louis Vuitton L'Immensité Eau de Parfum men", skipImage: true },
   'Libre-Yves-Saint-Laurent': { query: 'Yves Saint Laurent Libre Eau de Parfum' },
   'Prada-Paradoxe-Intense': { query: 'Prada Paradoxe Intense Eau de Parfum' },
   'Tom-Ford-Tobacco-Vanille': { query: 'Tom Ford Tobacco Vanille Eau de Parfum' },
-  'Maison-Francis-Kurkdjian-Baccarat-Rouge-540-1': { query: 'Maison Francis Kurkdjian Baccarat Rouge 540 Eau de Parfum' },
+  'baccarat-rouge-540-extrait-de-parfum-maison-francis-kurkdjian-unisex': { query: 'Baccarat Rouge 540 Extrait de Parfum' },
   'Creed-Aventus': { query: 'Creed Aventus', skipNotes: true, skipYear: true, skipPerfumers: true },
-  // Sin entrada exacta en Fragella (datos manuales): carolina-herrera-good-girl-edp, yves-saint-laurent-y-edp
+  // Sin entrada correcta en Fragella (datos manuales):
+  //   carolina-herrera-good-girl-edp, yves-saint-laurent-y-edp, jean-paul-gaultier-le-male-le-parfum
 }
 
 /** Orden de los campos al guardar: primero los manuales, al final los de Fragella. */
@@ -173,6 +175,7 @@ async function syncProduct(product) {
   product.rating = Number.parseFloat(fragrance.rating) || null
   product.popularity = fragrance.Popularity || null
 
+  if (expected.skipImage) return 'enriched'
   return await downloadMatchedImage(product, fragrance) ? 'downloaded' : 'enriched'
 }
 
