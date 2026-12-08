@@ -28,7 +28,7 @@ export function SiteHeader({ onSelectGender }: SiteHeaderProps) {
   return (
     <header className="site-header" style={{ backdropFilter: 'blur(16px) saturate(140%)' }}>
       <a className="brand-lockup" href="#inicio" aria-label="ASTA AROMA, inicio">
-        <Image src="/images/brand/logo.svg" alt="ASTA AROMA — Perfumería" width={560} height={150} className="brand-image" priority />
+        <Image src="/images/brand/logo.svg" alt="ASTA AROMA — Perfumería" width={1121} height={782} className="brand-image" priority />
       </a>
 
       <ThemeSwitcher />

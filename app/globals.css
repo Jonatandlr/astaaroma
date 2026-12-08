@@ -15,7 +15,7 @@ button { color: inherit; }
 .announcement-dot { color: #b7a98e; padding: 0 7px; }
 .site-header { height: 82px; padding: 0 6.3%; display: flex; align-items: center; justify-content: space-between; background: var(--cream); border-bottom: 1px solid rgba(23,25,24,.09); position: sticky; top: 0; z-index: 15; box-shadow: 0 4px 18px rgba(23,25,24,.035); }
 .brand-lockup { display: inline-flex; align-items: center; flex-shrink: 0; }
-.brand-image { display: block; width: 112px; height: auto; object-fit: contain; }
+.brand-image { display: block; width: 112px; height: auto; object-fit: contain; filter: brightness(.35) saturate(.6); }
 .footer-brand .brand-image { width: 102px; }
 .theme-switcher { display: inline-flex; align-items: center; gap: 3px; flex-shrink: 0; }
 .theme-choice { display: grid; place-items: center; width: 28px; height: 28px; padding: 0; border: 1px solid transparent; color: #77766f; background: transparent; cursor: pointer; transition: color .2s, border-color .2s, background .2s; }
@@ -165,6 +165,7 @@ button { color: inherit; }
 .site-footer { min-height: 103px; display: flex; align-items: center; justify-content: space-between; padding: 22px 6.3%; gap: 20px; }
 .footer-brand .brand-mark { color: var(--forest); }.footer-brand strong { font-size: 12px; }.footer-location, .copyright { color: #77766f; font-size: 8px; }
 .social-links { display: flex; gap: 18px; }.social-links a { color: #676960; font-size: 9px; }.social-links a:hover { color: var(--forest); }
+.social-icons { display: flex; gap: 10px; margin-top: 16px; }.social-icons a { display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid #d8d1c2; border-radius: 50%; color: white; transition: background .2s,color .2s; }.social-icons a:hover { background: var(--cream); color: var(--forest); }
 .floating-whatsapp { position: fixed; right: 21px; bottom: 21px; z-index: 10; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--forest); color: white; box-shadow: 0 4px 15px rgba(20,35,26,.2); }
 .modal-backdrop { position: fixed; z-index: 20; inset: 0; display: grid; place-items: center; padding: 25px; background: rgba(17,20,18,.58); backdrop-filter: blur(2px); }
 .detail-modal { position: relative; display: grid; grid-template-columns: 1fr 1fr; width: min(780px,100%); min-height: 420px; max-height: min(90vh,680px); overflow: auto; background: var(--cream); }
@@ -241,7 +242,7 @@ html[data-theme='dark'] .product-visual > .availability { background: rgba(24,27
 html[data-theme='dark'] .detail-modal, html[data-theme='dark'] .filter-drawer { background: #1e211f; color: #eee9df; }
 html[data-theme='dark'] .modal-close { color: #eee9df; background: #292d2a; border-color: #444842; }
 html[data-theme='dark'] .filter-drawer .filter-select select { background: #1e211f; }
-html[data-theme='dark'] .brand-image { filter: brightness(0) invert(1); opacity: .92; }
+html[data-theme='dark'] .brand-image { filter: none; }
 html[data-theme='dark'] .floating-whatsapp { background: #81916a; color: #101310; }
 html[data-theme='dark'] :focus-visible { outline-color: #a4b38b; }
 @media (max-width: 760px) { html[data-theme='dark'] .main-nav { background: #1b1e1c; border-color: #393d39; } html[data-theme='dark'] .main-nav a { border-color: #343834; } }

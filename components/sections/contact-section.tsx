@@ -2,6 +2,7 @@ import { ArrowRight, MessageCircle } from 'lucide-react'
 import { store } from '@/src/lib/products'
 import { Eyebrow } from '@/components/shared/eyebrow'
 import { WhatsAppLink } from '@/components/shared/whatsapp-link'
+import { SocialIconLinks } from '@/components/shared/social-links'
 
 export function ContactSection() {
   return (
@@ -14,6 +15,7 @@ export function ContactSection() {
         <p>Escríbenos. Nos encantará ayudarte a encontrarlo.</p>
         <WhatsAppLink className="button-light"><MessageCircle size={17} /> Platicar por WhatsApp <ArrowRight size={15} /></WhatsAppLink>
         {!store.whatsappNumber && <span className="setup-note light-note">Canal de WhatsApp próximamente.</span>}
+        <SocialIconLinks />
       </div>
       <span className="contact-coordinate">25° 41&apos; N · 100° 19&apos; O</span>
     </section>

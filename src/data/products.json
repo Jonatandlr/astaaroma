@@ -450,7 +450,7 @@
     "variants": [
       {
         "sizeMl": 100,
-        "stockQuantity": 3,
+        "stockQuantity": 2,
         "price": 2199,
         "salePrice": 1860
       }
@@ -814,7 +814,7 @@
     "variants": [
       {
         "sizeMl": 90,
-        "stockQuantity": 6,
+        "stockQuantity": 4,
         "price": 1899,
         "salePrice": null
       }
@@ -1200,7 +1200,7 @@
     "category": "designer",
     "visible": true,
     "featured": false,
-    "badges": [],
+    "badges": ["tester disponible"],
     "description": "",
     "currency": "MXN",
     "variants": [

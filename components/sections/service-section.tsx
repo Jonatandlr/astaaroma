@@ -4,7 +4,7 @@ import { Eyebrow } from '@/components/shared/eyebrow'
 const services = [
   { Icon: MessageCircle, title: 'Atención personalizada', text: 'Te ayudamos a elegir tu próxima fragancia.' },
   { Icon: Check, title: 'Consulta disponibilidad', text: 'Pregunta por el aroma que buscas.' },
-  { Icon: ArrowRight, title: 'Entregas locales', text: 'Servicio local en Monterrey.' },
+  { Icon: ArrowRight, title: 'Entregas y envíos', text: 'Entrega en persona en Monterrey y envíos por paquetería a todo México.' },
 ]
 
 export function ServiceSection() {
