@@ -1,6 +1,7 @@
 import { ArrowRight } from 'lucide-react'
 import type { Product } from '@/src/types/product'
-import { featuredProducts, productFullName } from '@/src/lib/products'
+import { featuredProducts, productFullName, productPath } from '@/src/lib/products'
+import { openUnlessModified } from '@/src/lib/links'
 import { Bottle } from '@/components/shared/bottle'
 import { Eyebrow } from '@/components/shared/eyebrow'
 import { Price } from '@/components/shared/price'
@@ -19,7 +20,7 @@ export function FeaturedSection({ onSelectProduct }: { onSelectProduct: (product
 
       <div className="featured-grid">
         {featuredProducts.slice(0, 4).map((product, index) => (
-          <button key={product.id} className="featured-card" data-reveal onClick={() => onSelectProduct(product)}>
+          <a key={product.id} className="featured-card" data-reveal href={productPath(product)} onClick={openUnlessModified(() => onSelectProduct(product))}>
             <div className={`featured-photo featured-photo-${index + 1}`}>
               <Bottle name={productFullName(product)} image={product.image} />
               <span className="featured-index">0{index + 1}</span>
@@ -30,7 +31,7 @@ export function FeaturedSection({ onSelectProduct }: { onSelectProduct: (product
               <strong>{product.name}</strong>
               <Price product={product} />
             </div>
-          </button>
+          </a>
         ))}
       </div>
     </section>

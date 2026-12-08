@@ -8,26 +8,26 @@ import { ThemeSwitcher } from '@/components/theme-switcher'
 import { WhatsAppLink } from '@/components/shared/whatsapp-link'
 
 interface SiteHeaderProps {
-  /** Los enlaces Hombre/Mujer/Unisex filtran el catálogo además de navegar. */
-  onSelectGender: (gender: Gender) => void
+  /** En la portada, los enlaces Hombre/Mujer/Unisex filtran el catálogo además de navegar. */
+  onSelectGender?: (gender: Gender) => void
 }
 
 const navLinks: { label: string; href: string; gender?: Gender }[] = [
-  { label: 'Inicio', href: '#inicio' },
-  { label: 'Catálogo', href: '#catalogo' },
-  { label: 'Hombre', href: '#catalogo', gender: 'men' },
-  { label: 'Mujer', href: '#catalogo', gender: 'women' },
-  { label: 'Unisex', href: '#catalogo', gender: 'unisex' },
-  { label: 'Ofertas', href: '#ofertas' },
-  { label: 'Contacto', href: '#contacto' },
+  { label: 'Inicio', href: '/#inicio' },
+  { label: 'Catálogo', href: '/#catalogo' },
+  { label: 'Hombre', href: '/#catalogo', gender: 'men' },
+  { label: 'Mujer', href: '/#catalogo', gender: 'women' },
+  { label: 'Unisex', href: '/#catalogo', gender: 'unisex' },
+  { label: 'Ofertas', href: '/#ofertas' },
+  { label: 'Contacto', href: '/#contacto' },
 ]
 
-export function SiteHeader({ onSelectGender }: SiteHeaderProps) {
+export function SiteHeader({ onSelectGender }: SiteHeaderProps = {}) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
 
   return (
     <header className="site-header" style={{ backdropFilter: 'blur(16px) saturate(140%)' }}>
-      <a className="brand-lockup" href="#inicio" aria-label="ASTA AROMA, inicio">
+      <a className="brand-lockup" href="/#inicio" aria-label="ASTA AROMA, inicio">
         <Image src="/images/brand/logo.svg" alt="ASTA AROMA — Perfumería" width={1121} height={782} className="brand-image" priority />
       </a>
 
@@ -48,7 +48,7 @@ export function SiteHeader({ onSelectGender }: SiteHeaderProps) {
             key={label}
             href={href}
             onClick={() => {
-              if (gender) onSelectGender(gender)
+              if (gender) onSelectGender?.(gender)
               setMobileMenuOpen(false)
             }}
           >

@@ -13,6 +13,23 @@ export const brands = [...new Set(products.map((product) => product.brand))].sor
 
 export const productFullName = (product: Product) => `${product.brand} ${product.name}`
 
+/** "Jean Paul Gaultier Le Male Le Parfum" → "jean-paul-gaultier-le-male-le-parfum" */
+export const slugify = (value: string) =>
+  value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
+
+/** Slug de la página propia del perfume (/perfumes/[slug]), a partir de marca + nombre. */
+export const productSlug = (product: Product) => slugify(productFullName(product))
+export const productPath = (product: Product) => `/perfumes/${productSlug(product)}`
+
+// Dos perfumes con el mismo slug pisarían su página: mejor fallar al compilar.
+const slugCounts = new Map<string, string[]>()
+for (const product of products) slugCounts.set(productSlug(product), [...(slugCounts.get(productSlug(product)) ?? []), product.id])
+for (const [slug, ids] of slugCounts) {
+  if (ids.length > 1) throw new Error(`Slug repetido "${slug}" en products.json: ${ids.join(', ')}. Cambia el nombre de uno de ellos.`)
+}
+
+export const productBySlug = (slug: string) => products.find((product) => productSlug(product) === slug)
+
 /** "60 · 100 ml" */
 export const sizesLabel = (product: Product) => {
   const sizes = [...new Set(sortedVariants(product).map((variant) => variant.sizeMl))]

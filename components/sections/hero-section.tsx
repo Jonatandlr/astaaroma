@@ -6,8 +6,9 @@ export function HeroSection() {
   return (
     <section className="hero" id="inicio">
       <div className="hero-content">
-        <Eyebrow>PERFUMERÍA · MONTERREY, N.L.</Eyebrow>
-        <h1>Encuentra tu<br />próxima <em>fragancia.</em></h1>
+        {/* El H1 lleva la intención de búsqueda; la frase grande queda igual visualmente. */}
+        <h1 className="hero-h1"><Eyebrow>PERFUMES DE DISEÑADOR Y NICHO EN MONTERREY, N.L.</Eyebrow></h1>
+        <p className="hero-title">Encuentra tu<br />próxima <em>fragancia.</em></p>
         <p>Una selección cuidada de perfumería de diseñador y de nicho. Fragancias para cada personalidad, ocasión y estilo.</p>
         <div className="hero-actions">
           <a href="#catalogo" className="button-primary">Explorar catálogo <ArrowRight size={16} /></a>

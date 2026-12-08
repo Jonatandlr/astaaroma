@@ -1,11 +1,11 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, type ReactNode } from 'react'
 import { MessageCircle, X } from 'lucide-react'
 import type { Product, ProductVariant } from '@/src/types/product'
-import { sortedVariants, variantLabel, variantStatus } from '@/src/lib/catalog'
+import { productStatus, sortedVariants, variantLabel, variantStatus } from '@/src/lib/catalog'
 import { translateAccord, translatePerformance, translatePopularity } from '@/src/lib/labels'
-import { productFullName, store } from '@/src/lib/products'
+import { productFullName, productPath, store } from '@/src/lib/products'
 import { AvailabilityBadge } from '@/components/shared/availability-badge'
 import { Bottle } from '@/components/shared/bottle'
 import { VariantPrice } from '@/components/shared/price'
@@ -16,21 +16,61 @@ interface ProductDetailsProps {
   onClose: () => void
 }
 
+interface ProductInfoProps {
+  product: Product
+  headingLevel?: 'h1' | 'h2'
+  headingId?: string
+  /** Se muestra al final de la ficha (p. ej. el enlace a la página del perfume). */
+  children?: ReactNode
+}
+
 /**
- * Modal con la ficha completa del perfume.
+ * Ficha completa del perfume: se usa en el modal del catálogo y en /perfumes/[slug].
  * Precio, stock y tamaño dependen de la presentación elegida.
  * Acordes, notas, duración, estela, valoración, año y perfumistas vienen de Fragella
  * (guardados en products.json por `scripts/sync-perfume-images.mjs`).
  *
  * Montar con `key={product.id}` para que la presentación elegida se reinicie al cambiar de perfume.
  */
-export function ProductDetails({ product, onClose }: ProductDetailsProps) {
+export function ProductInfo({ product, headingLevel = 'h2', headingId, children }: ProductInfoProps) {
   const variants = sortedVariants(product)
   const [selectedIndex, setSelectedIndex] = useState(() =>
     Math.max(0, variants.findIndex((variant) => variantStatus(variant) !== 'out_of_stock')))
   const variant = variants[selectedIndex]
   const status = variantStatus(variant)
   const concentration = variants.length === 1 ? [product.concentration, variantLabel(variant)] : [product.concentration]
+  const Heading = headingLevel
+
+  return (
+    <div className="detail-copy">
+      <span className="eyebrow">{product.brand} · {product.category === 'niche' ? 'Perfumería de nicho' : 'Diseñador'}</span>
+      {/* El nombre lleva la marca (oculta a la vista, ya está arriba) para que el encabezado diga "Versace Eros". */}
+      <Heading id={headingId} className="detail-title"><span className="sr-only">{product.brand} </span>{product.name}</Heading>
+      {concentration.some(Boolean) && <p className="detail-meta">{concentration.filter(Boolean).join(' · ')}</p>}
+
+      {variants.length > 1 && <SizeSelector variants={variants} selectedIndex={selectedIndex} onSelect={setSelectedIndex} />}
+
+      <div className="detail-price"><VariantPrice variant={variant} /></div>
+      <AvailabilityBadge status={status} />
+      {product.description && <p className="detail-description">{product.description}</p>}
+
+      <Accords accords={product.accords} />
+      <Notes notes={product.notes} />
+      <Performance product={product} />
+      <Facts year={product.year} perfumers={product.perfumers} />
+
+      <WhatsAppLink product={product} variant={variant} className="button-primary detail-cta">
+        <MessageCircle size={17} />{ctaLabel(status)}
+      </WhatsAppLink>
+      {!store.whatsappNumber && <p className="setup-note">Contacto por WhatsApp próximamente.</p>}
+      {children}
+    </div>
+  )
+}
+
+/** Modal del catálogo. Enlaza a la página propia del perfume. */
+export function ProductDetails({ product, onClose }: ProductDetailsProps) {
+  const status = productStatus(product)
 
   return (
     <div
@@ -46,27 +86,9 @@ export function ProductDetails({ product, onClose }: ProductDetailsProps) {
           <Bottle name={productFullName(product)} image={product.image} large out={status === 'out_of_stock'} />
         </div>
 
-        <div className="detail-copy">
-          <span className="eyebrow">{product.brand} · {product.category === 'niche' ? 'Perfumería de nicho' : 'Diseñador'}</span>
-          <h2 id="detail-title">{product.name}</h2>
-          {concentration.some(Boolean) && <p className="detail-meta">{concentration.filter(Boolean).join(' · ')}</p>}
-
-          {variants.length > 1 && <SizeSelector variants={variants} selectedIndex={selectedIndex} onSelect={setSelectedIndex} />}
-
-          <div className="detail-price"><VariantPrice variant={variant} /></div>
-          <AvailabilityBadge status={status} />
-          {product.description && <p className="detail-description">{product.description}</p>}
-
-          <Accords accords={product.accords} />
-          <Notes notes={product.notes} />
-          <Performance product={product} />
-          <Facts year={product.year} perfumers={product.perfumers} />
-
-          <WhatsAppLink product={product} variant={variant} className="button-primary detail-cta">
-            <MessageCircle size={17} />{ctaLabel(status)}
-          </WhatsAppLink>
-          {!store.whatsappNumber && <p className="setup-note">Contacto por WhatsApp próximamente.</p>}
-        </div>
+        <ProductInfo product={product} headingId="detail-title">
+          <a className="text-link detail-page-link" href={productPath(product)}>Ver página del perfume</a>
+        </ProductInfo>
       </section>
     </div>
   )
