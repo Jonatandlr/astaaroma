@@ -2,6 +2,14 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "astaaroma",
   "compatibility_date": "2026-12-01",
+  // Publica en astaaroma.<cuenta>.workers.dev y crea ligas para las ramas de prueba
+  "workers_dev": true,
+  "preview_urls": true,
+  // Dominio propio (comprado en Cloudflare)
+  "routes": [
+    { "pattern": "astaaroma.com", "custom_domain": true },
+    { "pattern": "www.astaaroma.com", "custom_domain": true }
+  ],
   // Sitio estático: `pnpm run build` genera ./out (next.config.mjs → output: 'export')
   "assets": {
     "directory": "./out",
