@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "astaaroma",
+  "compatibility_date": "2026-12-01",
+  // Sitio estático: `pnpm run build` genera ./out (next.config.mjs → output: 'export')
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
