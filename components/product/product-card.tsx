@@ -2,7 +2,8 @@ import { ArrowRight } from 'lucide-react'
 import type { Product } from '@/src/types/product'
 import { bestDiscount, productStatus } from '@/src/lib/catalog'
 import { badgeNames } from '@/src/lib/labels'
-import { productFullName, productMeta } from '@/src/lib/products'
+import { productFullName, productMeta, productPath } from '@/src/lib/products'
+import { openUnlessModified } from '@/src/lib/links'
 import { AvailabilityBadge } from '@/components/shared/availability-badge'
 import { Bottle } from '@/components/shared/bottle'
 import { Price } from '@/components/shared/price'
@@ -12,7 +13,10 @@ interface ProductCardProps {
   onSelect: (product: Product) => void
 }
 
-/** Tarjeta de la cuadrícula del catálogo. Al hacer clic abre el modal de detalles. */
+/**
+ * Tarjeta de la cuadrícula del catálogo. Es un enlace real a /perfumes/[slug] (lo siguen Google y
+ * "abrir en otra pestaña"); un clic normal abre el modal de detalles sin salir de la página.
+ */
 export function ProductCard({ product, onSelect }: ProductCardProps) {
   const discount = bestDiscount(product)
   const status = productStatus(product)
@@ -20,7 +24,7 @@ export function ProductCard({ product, onSelect }: ProductCardProps) {
 
   return (
     <article className="product-card" data-reveal>
-      <button className="product-card-button" onClick={() => onSelect(product)} aria-label={`Ver detalles de ${productFullName(product)}`}>
+      <a className="product-card-button" href={productPath(product)} onClick={openUnlessModified(() => onSelect(product))}>
         <div className="product-visual">
           <Bottle name={productFullName(product)} image={product.image} out={status === 'out_of_stock'} />
           <div className="card-tags">
@@ -31,13 +35,12 @@ export function ProductCard({ product, onSelect }: ProductCardProps) {
           <AvailabilityBadge status={status} />
         </div>
         <div className="product-copy">
-          <span className="product-brand">{product.brand}</span>
-          <h3>{product.name}</h3>
+          <h3><span className="product-brand">{product.brand}</span> {product.name}</h3>
           <div className="product-meta">{productMeta(product) || ' '} </div>
           <Price product={product} />
         </div>
-      </button>
-      <button className="details-link" onClick={() => onSelect(product)}>Ver detalles <ArrowRight size={14} /></button>
+      </a>
+      <a className="details-link" href={productPath(product)} onClick={openUnlessModified(() => onSelect(product))} aria-label={`Ver detalles de ${productFullName(product)}`}>Ver detalles <ArrowRight size={14} /></a>
     </article>
   )
 }

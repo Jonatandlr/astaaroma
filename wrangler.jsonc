@@ -5,6 +5,8 @@
   // Publica en astaaroma.<cuenta>.workers.dev y crea ligas para las ramas de prueba
   "workers_dev": true,
   "preview_urls": true,
+  // Necesario para que las ramas que no son master se publiquen como "Preview" (`wrangler preview`)
+  "previews": {},
   // Dominio propio (comprado en Cloudflare)
   "routes": [
     { "pattern": "astaaroma.com", "custom_domain": true },
