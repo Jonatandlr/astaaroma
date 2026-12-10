@@ -1,5 +1,5 @@
 export type Gender = 'men' | 'women' | 'unisex'
-export type Category = 'designer' | 'niche'
+export type Category = 'designer' | 'niche' | 'arabic'
 export type Availability = 'available' | 'out_of_stock' | 'coming_soon' | 'low_stock'
 export type ProductBadge = 'nuevo' | 'mas_vendido' | 'destacado' | 'edicion_limitada' | 'exclusivo'
 

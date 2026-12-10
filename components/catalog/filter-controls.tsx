@@ -23,6 +23,7 @@ export function FilterControls({ filters, setFilter }: FilterControlsProps) {
         <option value="all">Todas</option>
         <option value="designer">Diseñador</option>
         <option value="niche">Nicho</option>
+        <option value="arabic">Árabe</option>
       </FilterSelect>
 
       <FilterSelect label="Disponibilidad" value={filters.availability} onChange={(value) => setFilter('availability', value as 'all' | Availability)}>

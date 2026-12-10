@@ -2,7 +2,7 @@
 
 import { useState, type ReactNode } from 'react'
 import { MessageCircle, X } from 'lucide-react'
-import type { Product, ProductVariant } from '@/src/types/product'
+import type { Category, Product, ProductVariant } from '@/src/types/product'
 import { productStatus, sortedVariants, variantLabel, variantStatus } from '@/src/lib/catalog'
 import { translateAccord, translatePerformance, translatePopularity } from '@/src/lib/labels'
 import { productFullName, productPath, store } from '@/src/lib/products'
@@ -10,6 +10,12 @@ import { AvailabilityBadge } from '@/components/shared/availability-badge'
 import { Bottle } from '@/components/shared/bottle'
 import { VariantPrice } from '@/components/shared/price'
 import { WhatsAppLink } from '@/components/shared/whatsapp-link'
+
+const categoryLabels: Record<Category, string> = {
+  designer: 'Diseñador',
+  niche: 'Perfumería de nicho',
+  arabic: 'Perfumería árabe',
+}
 
 interface ProductDetailsProps {
   product: Product
@@ -43,7 +49,7 @@ export function ProductInfo({ product, headingLevel = 'h2', headingId, children 
 
   return (
     <div className="detail-copy">
-      <span className="eyebrow">{product.brand} · {product.category === 'niche' ? 'Perfumería de nicho' : 'Diseñador'}</span>
+      <span className="eyebrow">{product.brand} · {categoryLabels[product.category]}</span>
       {/* El nombre lleva la marca (oculta a la vista, ya está arriba) para que el encabezado diga "Versace Eros". */}
       <Heading id={headingId} className="detail-title"><span className="sr-only">{product.brand} </span>{product.name}</Heading>
       {concentration.some(Boolean) && <p className="detail-meta">{concentration.filter(Boolean).join(' · ')}</p>}
