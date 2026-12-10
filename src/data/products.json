@@ -198,7 +198,7 @@
       {
         "sizeMl": 125,
         "stockQuantity": 2,
-        "price": null,
+        "price": 2599,
         "salePrice": null
       }
     ],
@@ -234,7 +234,7 @@
       {
         "sizeMl": 100,
         "stockQuantity": 5,
-        "price": 2299,
+        "price": 1999,
         "salePrice": null
       }
     ],
@@ -297,7 +297,7 @@
       {
         "sizeMl": 100,
         "stockQuantity": 3,
-        "price": 2499,
+        "price": 2599,
         "salePrice": null
       }
     ],
@@ -748,7 +748,7 @@
       {
         "sizeMl": 80,
         "stockQuantity": 3,
-        "price": null,
+        "price": 2599,
         "salePrice": null
       }
     ],
@@ -997,7 +997,7 @@
       {
         "sizeMl": 70,
         "stockQuantity": 1,
-        "price": null,
+        "price": 6799,
         "salePrice": null
       }
     ],
