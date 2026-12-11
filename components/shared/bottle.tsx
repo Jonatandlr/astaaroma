@@ -29,6 +29,8 @@ export function Bottle({ name, image, out = false, large = false }: BottleProps)
             fill
             sizes={large ? '(max-width: 720px) 80vw, 42vw' : '(max-width: 640px) 44vw, 24vw'}
             className="product-image"
+            /* La versión grande (página del perfume y modal) es la imagen principal: se carga de inmediato. */
+            loading={large ? 'eager' : undefined}
             onError={() => setUnavailableImage(image)}
           />
           <span className="scene-caption" aria-hidden="true">ASTA AROMA · PERFUMERÍA</span>

@@ -286,3 +286,70 @@ html[data-reveal-ready='true'] [data-reveal]:not([data-reveal-visible='true']) {
 html[data-theme='dark'] .price-from { color: #a9a59b; }
 html[data-theme='dark'] .size-options button { color: #ddd7cc; border-color: #393d39; }
 html[data-theme='dark'] .size-options button.is-active { background: #81916a; border-color: #81916a; color: #121512; }
+
+/* ---- Temporada navideña ---- */
+:root { --xmas-red: #9e1b1f; --xmas-red-deep: #6e1014; --xmas-gold: #d4af6a; --xmas-green: #1f4a34; }
+.announcement-holiday { background: linear-gradient(90deg, var(--xmas-red-deep), var(--xmas-red) 50%, var(--xmas-red-deep)); color: #fbeedd; }
+.announcement-holiday .announcement-dot { color: var(--xmas-gold); }
+.announcement-holiday > span:first-child { color: #ffe9bf; font-weight: 600; }
+/* Guirnalda de rayas rojo / blanco / verde bajo el encabezado */
+.site-header { border-bottom: 0; }
+.site-header::after { content: ''; position: absolute; left: 0; right: 0; bottom: -3px; height: 3px; background: repeating-linear-gradient(90deg, var(--xmas-red) 0 18px, #f3efe6 18px 24px, var(--xmas-green) 24px 42px, #f3efe6 42px 48px); }
+/* Serie de luces */
+.holiday-lights { position: absolute; left: 0; right: 0; bottom: -17px; height: 14px; display: flex; justify-content: space-around; pointer-events: none; }
+.holiday-lights i { position: relative; width: 6px; height: 10px; margin-top: 3px; border-radius: 50% 50% 45% 45%; background: var(--c); box-shadow: 0 0 8px 2px var(--c); animation: bulb-twinkle 1.8s ease-in-out infinite alternate; }
+.holiday-lights i::before { content: ''; position: absolute; top: -3px; left: 1px; width: 4px; height: 3px; background: #4b4f4a; border-radius: 1px; }
+.holiday-lights i:nth-child(4n+1) { --c: #ff4d4d; }
+.holiday-lights i:nth-child(4n+2) { --c: #ffd36b; animation-delay: -.45s; }
+.holiday-lights i:nth-child(4n+3) { --c: #4fd18b; animation-delay: -.9s; }
+.holiday-lights i:nth-child(4n+4) { --c: #6fb7ff; animation-delay: -1.35s; }
+.holiday-lights i:nth-child(odd) { margin-top: 5px; }
+@keyframes bulb-twinkle { from { opacity: .35; box-shadow: 0 0 2px 0 var(--c); } to { opacity: 1; box-shadow: 0 0 10px 3px var(--c); } }
+@media (max-width: 760px) { .holiday-lights i:nth-child(n+15) { display: none; } .mobile-menu-button { margin-left: auto; } }
+/* Banda superior: texto con brillo dorado */
+.announcement-promo strong { color: #fff; font-weight: 800; letter-spacing: .12em; }
+.announcement-promo { background: linear-gradient(90deg, #ffe9bf 0%, #fff 45%, #ffe9bf 55%, #ffe9bf 100%); background-size: 250% 100%; -webkit-background-clip: text; background-clip: text; animation: promo-shine 4.5s linear infinite; }
+.announcement-promo, .announcement-promo .announcement-dot { -webkit-text-fill-color: transparent; }
+.announcement-promo strong { -webkit-text-fill-color: #fff; }
+@keyframes promo-shine { from { background-position: 100% 0; } to { background-position: -150% 0; } }
+/* Hero: chip y cielo estrellado */
+.hero-holiday-chip { display: inline-block; margin-top: 18px; padding: 5px 11px; border: 1px solid rgba(212,175,106,.55); color: var(--xmas-gold); font-size: 9px; letter-spacing: .18em; text-transform: uppercase; }
+.hero .hero-title { margin-top: 18px; }
+.hero-stars { position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .8; background-image: radial-gradient(1.5px 1.5px at 12% 18%, #ffe9bf, transparent), radial-gradient(1px 1px at 28% 72%, #fff, transparent), radial-gradient(2px 2px at 46% 10%, #d4af6a, transparent), radial-gradient(1px 1px at 63% 38%, #fff, transparent), radial-gradient(1.5px 1.5px at 82% 22%, #ffe9bf, transparent), radial-gradient(1px 1px at 90% 66%, #fff, transparent), radial-gradient(2px 2px at 8% 58%, #d4af6a, transparent), radial-gradient(1px 1px at 72% 86%, #fff, transparent), radial-gradient(1.5px 1.5px at 38% 46%, #ffe9bf, transparent); animation: stars-twinkle 3.2s ease-in-out infinite alternate; }
+@keyframes stars-twinkle { from { opacity: .35; } to { opacity: .95; } }
+/* Etiqueta de oferta con regalo */
+.tag-offer { display: inline-flex; align-items: center; gap: 4px; }
+/* Montón de nieve sobre el pie de página */
+.site-footer { position: relative; margin-top: 18px; }
+.site-footer::before { content: ''; position: absolute; left: 0; right: 0; top: -16px; height: 17px; pointer-events: none; background: radial-gradient(ellipse 34px 17px at 50% 100%, #eef1ee 98%, transparent) 0 0 / 52px 17px repeat-x, radial-gradient(ellipse 22px 11px at 50% 100%, #fff 98%, transparent) 26px 6px / 44px 11px repeat-x; opacity: .9; }
+/* Precios y etiquetas de oferta en rojo navideño */
+.tag-offer { background: var(--xmas-red); color: #fff; }
+.price-sale { color: var(--xmas-red); }
+/* Sección de ofertas: rojo profundo con detalles dorados */
+.offer-section { background: radial-gradient(circle at 80% 50%, #b3262b, var(--xmas-red) 40%, var(--xmas-red-deep)); }
+.offer-section .eyebrow { color: #f3dcb0; }.offer-section .eyebrow-rule { background: var(--xmas-gold); }
+.offer-copy h2 em { color: var(--xmas-gold); }
+.offer-copy p { color: #f5dcd4; }
+.offer-mark { color: #f6e3c0; border-color: rgba(212,175,106,.5); }.offer-mark::before { border-color: rgba(212,175,106,.3); }.offer-mark i { background: var(--xmas-gold); }
+.offer-section .button-light { border-color: var(--xmas-gold); }
+.offer-section .button-light:hover { background: var(--xmas-gold); color: var(--xmas-red-deep); }
+.holiday-ornaments i:nth-child(3n)::after { background: radial-gradient(circle at 35% 30%, #b9e3c6, #2e7a4f 50%, #123322) !important; }
+/* Tema oscuro */
+html[data-theme='dark'] .announcement-holiday { background: linear-gradient(90deg, #4a0c0f, #74161a 50%, #4a0c0f); }
+html[data-theme='dark'] .tag-offer { background: #c2373b; color: #fff; }
+html[data-theme='dark'] .price-sale { color: #e0686b; }
+html[data-theme='dark'] .offer-section { background: radial-gradient(circle at 80% 50%, #7a1a1e, #5a1114 45%, #3a0b0d); border-color: #5a2a2a; }
+html[data-theme='dark'] .offer-copy p, html[data-theme='dark'] .offer-section .eyebrow { color: #e8cfc4; }
+.snowfall { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 30; }
+.snowflake { position: absolute; top: -12px; border-radius: 50%; background: #fff; box-shadow: 0 0 4px rgba(36,61,50,.35); animation: snow-fall linear infinite; will-change: transform; }
+@keyframes snow-fall { from { transform: translate3d(0,-12px,0); } to { transform: translate3d(var(--drift),105vh,0); } }
+html[data-theme='dark'] .snowflake { background: #f3efe6; box-shadow: none; }
+.holiday-ornaments { position: absolute; inset: 0 0 auto; height: 0; pointer-events: none; }
+.holiday-ornaments i { position: absolute; top: 0; width: 1px; background: rgba(197,182,157,.55); transform-origin: top center; animation: ornament-sway 5s ease-in-out infinite alternate; }
+.holiday-ornaments i:nth-child(2n) { animation-delay: -2.5s; }
+.holiday-ornaments i::after { content: ''; position: absolute; left: 50%; bottom: -14px; width: 15px; height: 15px; margin-left: -7.5px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #f3e6c8, #c5b69d 45%, #8a7a5c); box-shadow: 0 2px 6px rgba(0,0,0,.25); }
+.holiday-ornaments i:nth-child(3n)::after { background: radial-gradient(circle at 35% 30%, #e9a3a0, #a2302e 50%, #5e1716); }
+.holiday-ornaments i::before { content: ''; position: absolute; left: 50%; bottom: -3px; width: 5px; height: 4px; margin-left: -2.5px; background: #c5b69d; }
+@keyframes ornament-sway { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
+@media (max-width: 760px) { .holiday-ornaments i:nth-child(n+4) { display: none; } .snowflake:nth-child(2n) { display: none; } }
+@media (prefers-reduced-motion: reduce) { .snowfall { display: none; } .holiday-ornaments i, .holiday-lights i, .hero-stars, .announcement-promo { animation: none; } }

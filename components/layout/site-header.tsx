@@ -4,7 +4,7 @@ import { useState } from 'react'
 import Image from 'next/image'
 import { Menu, MessageCircle, X } from 'lucide-react'
 import type { Gender } from '@/src/types/product'
-import { ThemeSwitcher } from '@/components/theme-switcher'
+import { HolidayLights } from '@/components/layout/holiday-lights'
 import { WhatsAppLink } from '@/components/shared/whatsapp-link'
 
 interface SiteHeaderProps {
@@ -31,7 +31,7 @@ export function SiteHeader({ onSelectGender }: SiteHeaderProps = {}) {
         <Image src="/images/brand/logo.svg" alt="ASTA AROMA — Perfumería" width={1121} height={782} className="brand-image" priority />
       </a>
 
-      <ThemeSwitcher />
+      {/* Temporada navideña: solo modo oscuro. Para volver a permitir el tema claro, reponer <ThemeSwitcher />. */}
 
       <button
         className="mobile-menu-button"
@@ -58,6 +58,8 @@ export function SiteHeader({ onSelectGender }: SiteHeaderProps = {}) {
       </nav>
 
       <WhatsAppLink className="header-whatsapp"><MessageCircle size={15} /> WhatsApp</WhatsAppLink>
+
+      <HolidayLights />
     </header>
   )
 }

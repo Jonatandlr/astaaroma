@@ -10,6 +10,7 @@ import { AnnouncementBar } from '@/components/layout/announcement-bar'
 import { SiteHeader } from '@/components/layout/site-header'
 import { SiteFooter } from '@/components/layout/site-footer'
 import { FloatingWhatsApp } from '@/components/layout/floating-whatsapp'
+import { Snowfall } from '@/components/layout/snowfall'
 import { HeroSection } from '@/components/sections/hero-section'
 import { CategoryStrip } from '@/components/sections/category-strip'
 import { FeaturedSection } from '@/components/sections/featured-section'
@@ -46,6 +47,7 @@ export default function HomePage() {
 
       <SiteFooter />
       <FloatingWhatsApp />
+      <Snowfall />
       {activeProduct && <ProductDetails key={activeProduct.id} product={activeProduct} onClose={() => setActiveProduct(null)} />}
     </main>
   )
