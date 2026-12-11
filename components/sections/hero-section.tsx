@@ -8,7 +8,8 @@ export function HeroSection() {
     <section className="hero" id="inicio">
       <div className="hero-content">
         {/* El H1 lleva la intención de búsqueda; la frase grande queda igual visualmente. */}
-        <h1 className="hero-h1"><Eyebrow>PERFUMES DE DISEÑADOR Y NICHO EN MONTERREY, N.L.</Eyebrow></h1>
+        <h1 className="hero-h1"><Eyebrow>PERFUMES DE DISEÑADO,ARABES Y NICHO EN MONTERREY, N.L.</Eyebrow></h1>
+        <span className="hero-holiday-chip">✦ Edición navideña 2026</span>
         <p className="hero-title">Encuentra tu<br />próxima <em>fragancia.</em></p>
         <p>Una selección cuidada de perfumería de diseñador y de nicho. Fragancias para cada personalidad, ocasión y estilo.</p>
         <div className="hero-actions">
@@ -26,6 +27,7 @@ export function HeroSection() {
 function HeroArt() {
   return (
     <div className="hero-art" role="img" aria-label="Colección de frascos de perfume formados por partículas que se dispersan como un aroma">
+      <span className="hero-stars" aria-hidden="true" />
       <ParticleBottle />
     </div>
   )

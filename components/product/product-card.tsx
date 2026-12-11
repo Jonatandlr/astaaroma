@@ -1,4 +1,4 @@
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, Gift } from 'lucide-react'
 import type { Product } from '@/src/types/product'
 import { bestDiscount, productStatus } from '@/src/lib/catalog'
 import { badgeNames } from '@/src/lib/labels'
@@ -29,7 +29,7 @@ export function ProductCard({ product, onSelect }: ProductCardProps) {
           <Bottle name={productFullName(product)} image={product.image} out={status === 'out_of_stock'} />
           <div className="card-tags">
             {discount !== null
-              ? <span className="tag tag-offer">Oferta · {discount}%</span>
+              ? <span className="tag tag-offer"><Gift size={10} aria-hidden="true" /> Navidad · −{discount}%</span>
               : firstBadge && <span className="tag">{badgeNames[firstBadge] || firstBadge}</span>}
           </div>
           <AvailabilityBadge status={status} />
